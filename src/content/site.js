@@ -14,10 +14,22 @@ export const repoLinks = {
     "https://github.com/CloudChef/atlasclaw-doc/blob/main/docs/provider-integration/provider-loading.md",
   providerLoadingZh:
     "https://github.com/CloudChef/atlasclaw-doc/blob/main/i18n/zh-CN/docusaurus-plugin-content-docs/current/provider-integration/provider-loading.md",
+  providerExtensions:
+    "https://github.com/CloudChef/atlasclaw-doc/blob/main/docs/provider-integration/provider-extensions.md",
+  providerExtensionsZh:
+    "https://github.com/CloudChef/atlasclaw-doc/blob/main/i18n/zh-CN/docusaurus-plugin-content-docs/current/provider-integration/provider-extensions.md",
+  quickstart:
+    "https://github.com/CloudChef/atlasclaw/blob/main/docs/QUICKSTART.md",
+  quickstartZh:
+    "https://github.com/CloudChef/atlasclaw/blob/main/docs/QUICKSTART_CN.md",
   haGuide:
     "https://github.com/CloudChef/atlasclaw-doc/blob/main/docs/manuals/installation/configuration.md",
   haGuideZh:
     "https://github.com/CloudChef/atlasclaw-doc/blob/main/i18n/zh-CN/docusaurus-plugin-content-docs/current/manuals/installation/configuration.md",
+  upgradeGuide:
+    "https://github.com/CloudChef/atlasclaw-doc/blob/main/docs/manuals/installation/upgrade.md",
+  upgradeGuideZh:
+    "https://github.com/CloudChef/atlasclaw-doc/blob/main/i18n/zh-CN/docusaurus-plugin-content-docs/current/manuals/installation/upgrade.md",
   embeddedDocs:
     "https://github.com/CloudChef/atlasclaw-doc/blob/main/docs/provider-integration/embedded-menu-and-floating-ui.md",
   embeddedDocsZh:
@@ -26,8 +38,22 @@ export const repoLinks = {
     "https://github.com/CloudChef/atlasclaw-doc/blob/main/docs/provider-integration/smartcmp/editor-assistance.md",
   editorAssistanceZh:
     "https://github.com/CloudChef/atlasclaw-doc/blob/main/i18n/zh-CN/docusaurus-plugin-content-docs/current/provider-integration/smartcmp/editor-assistance.md",
+  opsAdvisoryDocs:
+    "https://github.com/CloudChef/atlasclaw-doc/blob/main/docs/provider-integration/ops-advisory/overview.md",
+  opsAdvisoryDocsZh:
+    "https://github.com/CloudChef/atlasclaw-doc/blob/main/i18n/zh-CN/docusaurus-plugin-content-docs/current/provider-integration/ops-advisory/overview.md",
+  auditReportDocs:
+    "https://github.com/CloudChef/atlasclaw-doc/blob/main/docs/provider-integration/audit-report/overview.md",
+  auditReportDocsZh:
+    "https://github.com/CloudChef/atlasclaw-doc/blob/main/i18n/zh-CN/docusaurus-plugin-content-docs/current/provider-integration/audit-report/overview.md",
   smartCmp:
     "https://github.com/CloudChef/atlasclaw-providers/tree/main/providers/SmartCMP-Provider",
+  opsAdvisory:
+    "https://github.com/CloudChef/atlasclaw-providers/tree/main/providers/ops-advisory",
+  auditReport:
+    "https://github.com/CloudChef/atlasclaw-providers/tree/main/providers/audit-report",
+  markdownVault:
+    "https://github.com/CloudChef/atlasclaw-providers/tree/main/providers/markdown-vault",
   jira:
     "https://github.com/CloudChef/atlasclaw-providers/tree/main/providers/jira"
 };
@@ -43,9 +69,9 @@ export const siteContent = {
       siteName: "AtlasClaw",
       defaultTitle: "AtlasClaw | Open Source Enterprise AI Agent Framework",
       defaultDescription:
-        "AtlasClaw is an open source enterprise AI agent framework for multi-user deployment, governed execution, provider-based integrations, webhook AI integration, SSO, RBAC, and enterprise-approved LLMs.",
+        "AtlasClaw is an open source (Apache-2.0) enterprise multi-user AI agent framework with SSO/RBAC governance, a pluggable Provider Extension Platform (UI, HTTP, shared cache, managed storage), three-tier model routing, embedded AI assistance, OS/software EOL/CVE advisory, and local-desensitization Document Audit.",
       footerTagline:
-        "Open source AI agent framework for governed enterprise systems."
+        "Open source AI agent framework for governed enterprise systems and pluggable provider apps."
     },
     nav: {
       home: "Home",
@@ -74,40 +100,53 @@ export const siteContent = {
       rights: "AtlasClaw website content for atlasclaw.ai"
     },
     home: {
-      title: "AtlasClaw | Open Source Enterprise AI Agent Framework",
+      title: "AtlasClaw | Open Source Enterprise AI Agent Framework & Provider Extension Platform",
       description:
-        "AtlasClaw is an open source enterprise AI agent framework for multi-user AI agents, governed execution, webhook AI integration, provider-based integrations, SSO, RBAC, and enterprise-approved LLMs.",
+        "AtlasClaw is an open source multi-user enterprise AI agent framework with SSO, RBAC, zero-token startup, Provider Management model routing, real Key x Model usage analytics, embedded context-aware AI assistance, and pluggable provider apps including SmartCMP, Ops Advisory (OS/software EOS/EOL/ELS & CVE), and Document Audit.",
+      keywords: [
+        "AtlasClaw",
+        "open source enterprise AI agent framework",
+        "multi-user AI agent platform",
+        "Provider Extension Platform",
+        "Provider Management model routing",
+        "embedded AI assistant",
+        "OS and software EOL EOS CVE analysis",
+        "Ops Advisory",
+        "Document Audit local desensitization",
+        "tokenless startup LLM platform",
+        "enterprise RBAC AI agent"
+      ],
       hero: {
-        eyebrow: "Open Source AI Agent Framework for Enterprise",
+        eyebrow: "Open Source Enterprise AI Agent Platform",
         title: "Open Source Enterprise AI Agent Framework",
         subtitle:
-          "Built for multi-user AI agent deployment, governed execution, and real enterprise AI application delivery.",
+          "Built for multi-user AI agent deployment, governed execution, embedded product intelligence, and pluggable enterprise provider applications.",
         description:
-          "AtlasClaw brings text and image conversations to enterprise-approved models, with SSO-based access, RBAC governance, and Skills and provider integrations for operational work. Image analysis requires a compatible, explicitly enabled model.",
+          "AtlasClaw pairs a thin, governed Core—with SSO/RBAC, zero-token startup, three-tier model routing, image and document chat, and self-service access tokens—with a versioned Provider Extension Platform that powers embedded assistants, Ops Advisory (OS/software EOL & CVE), and Document Audit.",
         primaryCta: { label: "Start with the core repo", href: repoLinks.core },
         secondaryCta: { label: "Read the architecture", href: "/en/architecture/" },
         panelTitle: "Enterprise fit",
-        panelStatus: "Open source",
+        panelStatus: "Apache-2.0 Open Source",
         signals: [
           {
             label: "Multi-user AI agent",
-            value: "One deployment for organization users",
-            detail: "Run one open source multi-user AI agent framework instead of per-user agent stacks."
+            value: "One governed deployment, isolated per user",
+            detail: "Run one multi-user framework with per-user workspaces, sessions, memory, attachments, and AES-256-GCM encrypted provider tokens."
           },
           {
-            label: "Systems by Skills",
-            value: "Webhook and provider-based integration",
-            detail: "Use webhook entrypoints and skills to bring AI capability into observability, ITSM, OA, CRM, and other existing enterprise systems."
+            label: "Provider Extension Platform",
+            value: "UI workspaces, HTTP APIs, shared cache & managed DB",
+            detail: "Extend AtlasClaw beyond chat with sandboxed sidebar UI extensions, typed HTTP routes, cluster-shared DB caching, Core-managed storage, and role-scoped permissions."
           },
           {
-            label: "Enterprise security and compliance",
-            value: "SSO, RBAC, and admin control",
-            detail: "SSO and RBAC keep governed AI agent execution aligned with enterprise-approved LLM providers."
+            label: "Model governance & usage",
+            value: "Zero-token startup, 3-tier routing & real Key × Model stats",
+            detail: "Boot without preconfigured keys, verify endpoints live in Web UI, route models per Provider or Skill, and track real call and token metrics."
           },
           {
-            label: "Multi channels",
-            value: "IM to Agent to Systems",
-            detail: "Use IM as the anywhere access layer: users reach AtlasClaw through Slack, WhatsApp, Feishu, WeCom, or DingTalk, then the agent executes skills and interacts with enterprise systems."
+            label: "Multi-channel & API access",
+            value: "Web, Embedded, Feishu / WeCom / DingTalk & Webhooks",
+            detail: "Reach one governed Agent from Web chat, embedded host pages, native Feishu, WeCom, and DingTalk bots, or personal Access Token and robot webhooks."
           }
         ]
       },
@@ -115,84 +154,89 @@ export const siteContent = {
         eyebrow: "Why AtlasClaw for enterprise",
         title: "Personal agents solve personal workflows. AtlasClaw solves enterprise ones.",
         description:
-          "Personal agents are useful for individuals. AtlasClaw is built for organizations that need a multi-user AI agent, governed execution, provider-based integrations, webhook AI integration, and model control.",
+          "Personal agents are useful for individuals. AtlasClaw is built for organizations that need multi-user isolation, governed execution, reusable Provider extensions, model cost visibility, and audit boundaries.",
         items: [
           {
             title: "Multi-user deployment",
             personalLabel: "Personal agent",
             personalText: "Each user configures their own agent stack, tools, and access separately.",
             atlasLabel: "AtlasClaw",
-            atlasText: "One multi-user AI agent deployment can serve users across the organization."
+            atlasText: "One multi-user AI agent deployment serves teams with strict per-user workspace, session, memory, and file isolation."
           },
           {
             title: "Controlled execution",
             personalLabel: "Personal agent",
             personalText: "Unsafe or over-permissive execution is hard to standardize and govern.",
             atlasLabel: "AtlasClaw",
-            atlasText: "Governed AI agent execution stays aligned with enterprise SSO and RBAC controls."
+            atlasText: "SSO, RBAC, explicit confirmation on writes, mandatory external secrets, and self-service access tokens keep every call within policy."
           },
           {
-            title: "Enterprise system access",
+            title: "Enterprise system & app extensions",
             personalLabel: "Personal agent",
-            personalText: "Individual tools rarely map cleanly onto internal enterprise systems.",
+            personalText: "Ad hoc scripts rarely map cleanly onto internal systems or full operational workspaces.",
             atlasLabel: "AtlasClaw",
-            atlasText: "Webhook entrypoints, Skills, and provider-based integrations let observability, ITSM, OA, CRM, SmartCMP, Jira, and other enterprise systems gain AI capability without rewriting them."
+            atlasText: "Pluggable Providers package schemas, auth, Skills, page Context, HTTP APIs, and sandboxed UI pages—powering SmartCMP, Ops Advisory, Document Audit, Markdown Vault, and Jira."
           },
           {
-            title: "Model governance",
+            title: "Model routing & usage governance",
             personalLabel: "Personal agent",
-            personalText: "Model access is often ad hoc and chosen per user.",
+            personalText: "Model keys are scattered per user with opaque spend and no capability control.",
             atlasLabel: "AtlasClaw",
-            atlasText: "Connect through enterprise-approved LLM providers and controlled deployment rules."
+            atlasText: "Administrators bind models across Provider, Provider Skill, and Standalone Skill tiers and monitor real API call and token usage by Key × Model."
           }
         ]
       },
       features: {
-        eyebrow: "Enterprise application focus",
-        title: "The core enterprise requirements are built in from the start.",
+        eyebrow: "Enterprise platform capabilities",
+        title: "Shared enterprise foundations built in from day one.",
         description:
-          "AtlasClaw is designed for organizations that want enterprise AI agent capabilities to live inside actual products, page context, workflows, permissions, and system boundaries.",
+          "Deploy authentication, permissions, multimodal chat, model governance, and storage once—then add embedded assistants, operational tools, and specialized provider workspaces without rebuilding infrastructure.",
         items: [
           {
-            title: "Embedded Agent with live Context",
+            title: "Embedded Agent with live page Context",
             description:
-              "Embed AtlasClaw into an enterprise application so the system gains an AI assistant through independent menu access or a compact floating interface."
+              "Embed AtlasClaw via independent menu, context-aware floating assistant, or config surface (surface=config) with isolated host-cookie sessions and zero backend rewrite."
           },
           {
-            title: "Multi-user AI agent deployment",
+            title: "Provider Extension Platform (v1 / Host API 1.1)",
             description:
-              "Run one multi-user AI agent deployment across teams instead of repeating personal setup for every employee."
+              "Ship full enterprise apps inside AtlasClaw with sandboxed left-nav UI extensions, 256 MiB / binary HTTP APIs, pinned Agent Host runs, cluster-shared DB cache, and Core-managed relational storage."
           },
           {
-            title: "Permission-controlled execution",
+            title: "Provider Management & 3-tier model routing",
             description:
-              "Keep execution under authenticated user permissions so unsafe actions are less likely to slip through."
+              "Toggle providers live without restart, bind allowed/default models per Provider or Skill, verify endpoints with zero-token startup, and track real Key × Model token usage."
           },
           {
-            title: "Skill-based multi-system integration",
+            title: "Multimodal chat & self-service Access Tokens",
             description:
-              "Connect observability, ITSM, OA, CRM, SmartCMP, Jira, and other internal systems through webhook entrypoints, Skills, and Providers so enterprise software can gain AI capability."
+              "Upload images and documents (PDF, DOCX, TXT, MD, CSV, JSON) in streaming chats, and let active users manage personal API tokens at /account/tokens for provider APIs, skills, and webhooks."
           },
           {
-            title: "Enterprise-approved model access",
+            title: "Ready-to-use reference Provider apps",
             description:
-              "Route AI requests through enterprise-approved LLM providers instead of ad hoc user-by-user model choices."
+              "Includes SmartCMP cloud operations, Ops Advisory for OS/software EOS/EOL/ELS & High/Critical CVE reviews, Document Audit (audit-report) with local CPU desensitization, and Markdown Vault."
           }
         ]
       },
       modes: {
-        eyebrow: "Deployment modes",
-        title: "Two deployment shapes. One execution model.",
+        eyebrow: "Application & deployment shapes",
+        title: "Three enterprise application shapes. One governed Core.",
         items: [
           {
-            title: "Embedded Agent Mode",
+            title: "Embedded HostApp Assistant",
             description:
-              "Bring the same AtlasClaw assistant into an Enterprise System through an independent menu entry or a floating interface. Both reuse the enterprise-system Cookie identity; the floating interface can follow page changes through dynamic Context matching."
+              "Bring AtlasClaw into existing software via independent menu, floating page-aware Context, or config surface—reusing host Cookie identity, upstream RBAC, workflows, and audit."
           },
           {
-            title: "Standalone Agent Mode",
+            title: "Standalone Multi-User & Multi-Channel Platform",
             description:
-              "Run AtlasClaw as a multi-user AI agent layer where users authenticate through SSO and access enterprise systems under governed permissions."
+              "Run one SSO- and RBAC-governed agent layer across Web chat, native Feishu, WeCom, and DingTalk bots, knowledge bases, and personal-token or robot webhooks."
+          },
+          {
+            title: "Pluggable Provider Extension Workspaces",
+            description:
+              "Deliver specialized apps directly on AtlasClaw's Extension Platform—such as Ops Advisory for OS/software lifecycle and CVE checks, or opt-in Document Audit for local-desensitization multimodal report review."
           }
         ]
       },
@@ -200,40 +244,40 @@ export const siteContent = {
         eyebrow: "How it works",
         title: "A clear path from user intent to governed system execution.",
         description:
-          "The framework stays modular: the core handles orchestration, while providers carry the system-specific contracts that make execution reliable.",
+          "The framework stays modular: Core owns auth, RBAC, model routing, storage, and orchestration, while Providers carry domain contracts and workspaces.",
         items: [
-          "Channels route requests into the AtlasClaw core.",
-          "The agent engine selects skills and orchestrates execution.",
-          "Providers translate work into target-system operations.",
-          "Enterprise systems remain the source of truth for auth and audit."
+          "Web, embedded surfaces, IM bots (Feishu, WeCom, DingTalk), APIs, and webhooks enter AtlasClaw Core.",
+          "Core enforces SSO/RBAC, global provider policies, and three-tier model routing.",
+          "Providers execute Skills, HTTP routes, shared-cache lookups, or UI workspaces under user or robot authority.",
+          "Enterprise systems and Core audit logs remain the verifiable source of truth."
         ]
       },
       paths: {
         eyebrow: "Start here",
-        title: "Choose the way you want to understand AtlasClaw.",
+        title: "Choose the way you want to explore AtlasClaw.",
         items: [
           {
             title: "Understand the core architecture",
             description:
-              "See how channels, core services, skills, and providers become one execution model.",
+              "See how Core services, Provider Management, and the Provider Extension Platform fit together.",
             href: "/en/architecture/"
           },
           {
-            title: "Study the provider model",
+            title: "Study the Provider Extension Platform",
             description:
-              "Learn how AtlasClaw packages integrations into reusable provider boundaries.",
+              "Learn how Providers declare schemas, Skills, UI extensions, HTTP routes, shared cache, and managed storage.",
             href: "/en/docs/providers/"
           },
           {
-            title: "Explore current and planned integrations",
+            title: "Explore reference Providers",
             description:
-              "See what exists today, what serves as reference architecture, and where the ecosystem is going.",
+              "Review SmartCMP, Ops Advisory (OS/software EOS/EOL/ELS & CVE), Document Audit, Markdown Vault, and Jira.",
             href: "/en/integrations/"
           },
           {
             title: "Embed AtlasClaw in an enterprise application",
             description:
-              "See the two Embedded surfaces, Cookie identity, dynamic Context matching, and the small enterprise-system bridge behind deep interaction.",
+              "See menu, floating, and config surfaces, isolated host-cookie sessions, dynamic Context matching, and host requirements.",
             href: "/en/embedded-agent/"
           }
         ]
@@ -873,7 +917,7 @@ export const siteContent = {
               eyebrow: "SmartCMP",
               title: "Request field contracts reduce cloud automation failures",
               body: [
-                "The SmartCMP Provider now carries clearer Compute and VM request field rules. For example, `systemDisk` must be submitted as an object, such as a JSON object containing the disk size. It should not be reduced to a number or string, and it should not be moved under `params`."
+                "The SmartCMP Provider now carries clearer Compute and VM request field rules. For example, systemDisk must be submitted as an object, such as a JSON object containing the disk size. It should not be reduced to a number or string, and it should not be moved under params."
               ],
               points: [
                 "System disk, flavor, image, network, and security group fields now map more closely to the SmartCMP API contract.",
@@ -1227,101 +1271,122 @@ export const siteContent = {
       ]
     },
     architecture: {
-      title: "Enterprise AI Agent Architecture | AtlasClaw",
+      title: "Enterprise AI Agent Architecture & Provider Extension Platform | AtlasClaw",
       description:
-        "AtlasClaw enterprise AI agent architecture covering thin core orchestration, provider runtime, Skill-based execution, webhook AI integration, governed execution, and permission inheritance.",
+        "AtlasClaw enterprise AI agent architecture: thin Core orchestration, Provider Extension Platform (UI, HTTP, Agent Host, shared cache, managed storage), Provider Management model routing, and permission inheritance.",
+      keywords: [
+        "enterprise AI agent architecture",
+        "AtlasClaw architecture",
+        "Provider Extension Platform",
+        "Provider Management model routing",
+        "Host API 1.1",
+        "Core-managed provider storage",
+        "multi-user AI agent RBAC"
+      ],
       hero: {
         eyebrow: "Architecture",
-        title: "Built for enterprise systems, not just personal agents.",
+        title: "Built for enterprise systems and pluggable provider apps, not just personal agents.",
         description:
-          "Personal agents such as OpenClaw are optimized for individual tools and user-owned setup. AtlasClaw separates core orchestration from provider runtime contracts so multi-user deployment, governed AI agent execution, and enterprise system boundaries can hold in production."
+          "Personal agents optimize for single-user local tooling. AtlasClaw separates a thin, provider-agnostic Core from versioned Provider packages and a full Extension Platform so multi-user isolation, governed model routing, embedded workspaces, and audit boundaries hold in production."
       },
       principles: [
         {
-          title: "Thin core",
+          title: "Thin, governed Core",
           description:
-            "The core owns routing, context, session, tooling, and execution orchestration. It does not absorb each platform's business rules."
+            "Core owns SSO/RBAC, user workspaces, sessions, streaming orchestration, three-tier model routing, real usage accounting, secret encryption, and Host Services—without absorbing domain rules."
         },
         {
-          title: "Rich providers",
+          title: "Full Provider Extension Platform",
           description:
-            "Each Provider packages configuration schema, auth behavior, reusable domain operations, thin Skills, Context, and normalization for target systems such as SmartCMP, Jira, ITSM, observability, OA, and CRM."
+            "Providers package config schemas, auth, domain services, thin Skills, page Context, sandboxed UI pages, HTTP APIs, shared DB cache namespaces, and Core-managed relational tables (dbschema.json)."
         },
         {
-          title: "Permission inheritance",
+          title: "Permission inheritance & secret hygiene",
           description:
-            "AtlasClaw passes through real user identity boundaries and lets target platforms keep authorization and auditing where they already belong."
+            "AtlasClaw enforces active Core roles and provider operation grants while passing real user authority downstream; mandatory external secrets and AES-256-GCM encryption protect stored credentials."
         }
       ],
       runtime: [
-        "Access channels include web UI, embedded panels, chat platforms, and programmatic webhook AI integration calls.",
-        "The AtlasClaw core exposes the API layer, session services, provider registry, and agent engine.",
-        "Skill-based execution is handed to providers that speak the target platform's auth and operation model.",
-        "External enterprise systems remain the execution target and source of operational truth."
+        "Access channels include Web UI, embedded menu/floating/config surfaces, native IM bots (Feishu, WeCom, DingTalk), personal Access Token APIs, and webhooks.",
+        "AtlasClaw Core provides API services, session/attachment management, Provider Management model routing, the Provider Extension Host, and the Agent Engine.",
+        "Providers execute Skills, HTTP endpoints, cluster-shared cache reads, Core-managed DB transactions, and Core-routed text/vision/grounded-web-search model bridges.",
+        "Enterprise systems and Core compliance logs remain the verifiable source of operational truth."
       ],
       comparison: [
         {
-          title: "Why not a personal-agent architecture?",
+          title: "Why a Provider Extension Platform instead of ad hoc plugins?",
           description:
-            "Personal agents such as OpenClaw fit individual productivity well. Enterprise environments need shared deployment, governed access, provider contracts, and system-side audit boundaries, which AtlasClaw makes explicit."
+            "Declarative manifests (provider.schema.json, runtime-api.json, dbschema.json) let teams deliver full operational apps like Ops Advisory and Document Audit without duplicating auth, RBAC, DB pools, or model gateways."
         },
         {
-          title: "Why provider-qualified skills?",
+          title: "Why three-tier Provider Management model routing?",
           description:
-            "Provider-qualified naming prevents collisions, keeps execution explicit, and makes webhook dispatch safer."
+            "Core resolves allowed and default models per Provider instance, Provider Skill, or Standalone Skill with cross-model stage handoff and real Key × Model usage tracking—never letting prompts escape approved endpoints."
         },
         {
-          title: "Why separate embedded and standalone modes?",
+          title: "Why isolate embedded host-cookie and standalone sessions?",
           description:
-            "Some teams need an in-product AI module. Others need a multi-user cross-system agent layer. AtlasClaw supports both without changing the core mental model."
+            "Embedded surfaces ignore ambient standalone local JWT cookies and scope tenant usernames cleanly, keeping embedded users aligned with the host system's active login."
         },
         {
-          title: "How do systems gain LLM brains?",
+          title: "How do systems trigger AtlasClaw safely?",
           description:
-            "Webhook entrypoints and provider-qualified skills let existing systems call AtlasClaw as an AI execution layer, so traditional products can gain LLM capability without rebuilding their own agent stack."
+            "External systems can invoke provider-qualified skills via scoped robot profiles (X-AtlasClaw-SK) or personal self-service Access Tokens (Authorization: Bearer) without bypassing RBAC."
         }
       ]
     },
     integrations: {
-      title: "Provider-Based Enterprise AI Agent Integrations | AtlasClaw",
+      title: "Provider-Based Enterprise AI Integrations & Extension Apps | AtlasClaw",
       description:
-        "AtlasClaw integration architecture for connecting enterprise systems through provider-based integrations, Skills, webhook AI integration, SmartCMP, Jira, and governed execution.",
+        "Explore AtlasClaw's Provider Extension Platform and reference providers: SmartCMP cloud operations, Ops Advisory (OS/software EOS/EOL/ELS & High/Critical CVE), Document Audit (audit-report), Markdown Vault, and Jira.",
+      keywords: [
+        "AtlasClaw providers",
+        "Provider Extension Platform",
+        "SmartCMP Provider",
+        "Ops Advisory Provider",
+        "OS software EOL EOS ELS CVE",
+        "Document Audit audit-report",
+        "local CPU document desensitization",
+        "Markdown Vault Provider",
+        "Jira Provider",
+        "enterprise AI webhook integration"
+      ],
       hero: {
         eyebrow: "Integrations",
-        title: "An integration architecture for enterprise systems, not just tool connectors.",
+        title: "One Provider Extension Platform for enterprise systems and specialized AI apps.",
         description:
-          "AtlasClaw turns integrations into provider contracts so IM, web, embedded apps, and webhook AI integration calls can reach one multi-user AI agent layer. Configured Providers can also map Enterprise System pages to live business objects and governed actions."
+          "AtlasClaw packages integrations as versioned Providers—combining schemas, auth, Skills, dynamic page Context, HTTP APIs, sandboxed UI workspaces, shared database caching, and Core-managed storage on one governed multi-user platform."
       },
       architecture: {
-        eyebrow: "Why this architecture",
-        title: "Integration is where enterprise AI either becomes reliable or falls apart.",
+        eyebrow: "Provider Extension Platform",
+        title: "Reusable platform building blocks so every Provider stays focused on domain value.",
         description:
-          "AtlasClaw is designed so integrations stay explicit. Providers hold system contracts, Skills stay executable and narrow, and the core keeps one reusable orchestration model for governed execution.",
+          "Whether connecting an existing cloud platform or shipping a standalone document review workspace, Providers inherit Core's shared runtime contracts.",
         items: [
           {
-            title: "Provider contracts, not loose tool wrappers",
+            title: "UI Extensions & Sandboxed iframe Host",
             description:
-              "Each provider-based integration owns its configuration schema, auth model, reusable domain rules, thin adapters, and references instead of leaking them into the core."
+              "Declare left-sidebar workspaces (extensions.ui) mounted at /ext/{provider_type}/{nav_id} with same-origin cookie auth, versioned asset serving, and a typed parent-iframe bridge."
           },
           {
-            title: "Skills become controlled system verbs",
+            title: "HTTP Runtime & Pinned Agent Host",
             description:
-              "Skills are the governed execution boundary between user intent and target-system action."
+              "Expose JSON or binary routes (runtime-api.json, up to 256 MiB bodies) with required_operation RBAC, plus ProviderAgentHost for deterministic skill runs in hidden provider-* sessions."
           },
           {
-            title: "One agent layer across many access channels",
+            title: "Core-Managed Model Bridges",
             description:
-              "IM, web, embedded modules, and webhook callers can all reach the same AtlasClaw execution model."
+              "Invoke run_text, multi-image run_visual, and optional-web-search run_grounded_text under Provider Management routing and real usage tracking—never exposing raw API keys."
           },
           {
-            title: "Existing systems gain AI without being rebuilt",
+            title: "Cluster-Shared Cache & Core-Managed DB",
             description:
-              "Traditional products can call AtlasClaw as a webhook AI integration layer instead of implementing their own agent stack from scratch."
+              "Share public lookups across HA nodes via host.cache leases (migration 016), and persist structured records via declarative dbschema.json and host.db ACLs without managing DB engines."
           },
           {
-            title: "Providers define page Context",
+            title: "Role-Scoped Operations & Activation Modes",
             description:
-              "Deterministic routes map an Enterprise System page to its current domain object, available actions, and the Provider capability that understands it."
+              "Surface localized operation_permissions and role_resource_scope controls directly in Role Management, supporting auto-default (extension_only) or explicit opt-in (requires_config_entry) packages."
           }
         ]
       },
@@ -1331,92 +1396,95 @@ export const siteContent = {
         description:
           "The integration model stays readable because every hop has a clear responsibility boundary.",
         items: [
-          "Users or systems reach AtlasClaw through IM, web UI, embedded panels, or webhook entrypoints; an Enterprise System can also publish normalized page changes for a floating assistant.",
-          "The agent engine selects provider-qualified skills and builds the execution plan.",
-          "Providers translate intent into target-system operations with the right auth and data boundaries.",
-          "Enterprise systems remain the operational source of truth for permissions, workflow state, and audit."
+          "Users or systems reach AtlasClaw through Web UI, Provider UI extensions, embedded panels, native IM bots (Feishu, WeCom, DingTalk), personal Access Token APIs, or robot webhooks.",
+          "Core enforces authentication, RBAC, global provider enablement, and three-tier model routing.",
+          "Providers execute Skills, HTTP handlers, shared-cache lookups, or Core-managed DB transactions under scoped authority.",
+          "Enterprise systems and Core compliance records remain the authoritative audit trail."
         ]
       },
       domains: {
-        eyebrow: "Enterprise domains",
-        title: "One provider model across the enterprise stack.",
+        eyebrow: "Reference Providers & Domains",
+        title: "Production reference integrations across cloud ops, advisory, compliance, and knowledge.",
         description:
-          "The same provider-based integration architecture can be applied across operational systems, business systems, developer systems, SmartCMP, and Jira.",
+          "Built on one Provider Extension Platform—covering external enterprise systems, zero-config advisory services, and opt-in compliance workspaces.",
         items: [
           {
-            eyebrow: "Reference today",
+            eyebrow: "Reference implementation",
             name: "SmartCMP",
             description:
-              "A versioned SmartCMP Provider reference with typed domain operations, page-aware requests and approvals, governed resource lifecycles, Security workflows, and read-only editor assistance.",
+              "Versioned cloud operations Provider with enriched single-alert analysis (dependency metrics + Elasticsearch task logs), component-model resource health, OS/software Context projection, catalog-policy pre-approvals, multi-resource request decomposition, direct application listing, FinOps, security compliance, and read-only editor assistance.",
             href: repoLinks.smartCmp
           },
           {
-            eyebrow: "Example today",
+            eyebrow: "Extension-only · Zero setup",
+            name: "Ops Advisory (EOL / EOS / CVE)",
+            description:
+              "Zero-config extension Provider analyzing OS and software support lifecycles (eos_date, eol_date, extended plans such as RHEL EUS/ELS, Ubuntu Pro/ESM, Windows ESU, Spring Commercial) and High/Critical CVE advisories via Chat or cluster-cached batch HTTP API, with optional native web search fallback.",
+            href: repoLinks.opsAdvisory
+          },
+          {
+            eyebrow: "Opt-in Extension · File Audit",
+            name: "Document Audit (audit-report)",
+            description:
+              "Opt-in (requires_config_entry) document review workspace (/ext/audit-report/file-audit) supporting .pdf/.docx/.doc/.wps main reports and spreadsheet/text references, local CPU rule + offline PP-OCRv4 text desensitization with human confirmation gate, role-authorized rule snapshots, multimodal review on desensitized PDFs, evidence screenshots, editable Word delivery, and System Audit ledger.",
+            href: repoLinks.auditReport
+          },
+          {
+            eyebrow: "Knowledge retrieval",
+            name: "Markdown Vault",
+            description:
+              "Runtime Markdown knowledge base retrieval with bounded ranking, persisted knowledge_no and verified source_url provenance, and multi-instance workspace isolation.",
+            href: repoLinks.markdownVault
+          },
+          {
+            eyebrow: "Working example",
             name: "Jira",
             description:
-              "A Jira provider example for issue operations, provider-qualified skills, and enterprise agent wiring patterns.",
+              "Jira Provider example demonstrating issue operations, provider-qualified skills, and enterprise agent wiring patterns.",
             href: repoLinks.jira
           },
           {
-            eyebrow: "IT operations",
-            name: "ITSM systems",
+            eyebrow: "Extensible enterprise stack",
+            name: "ITSM, Observability, OA/CRM & GitHub",
             description:
-              "Service and request workflows can be executed through governed providers instead of ad hoc tool calls."
-          },
-          {
-            eyebrow: "Observability",
-            name: "Monitoring and alerting systems",
-            description:
-              "Alerts, incidents, and operational diagnostics can be exposed as explicit skills."
-          },
-          {
-            eyebrow: "Business operations",
-            name: "OA, CRM, HR, and finance systems",
-            description:
-              "Business-side workflows can gain AI coordination while keeping system-side permissions and approvals intact."
-          },
-          {
-            eyebrow: "Developer systems",
-            name: "GitHub and engineering tools",
-            description:
-              "Development workflows can be integrated as provider domains instead of bolted-on personal-agent tools."
+              "Apply the same Provider contract to ticketing, monitoring, OA/CRM workflows, and developer tools—triggered interactively, from embedded pages, or via personal-token and robot webhooks."
           }
         ]
       },
       providerModel: {
         title: "Provider model",
         description:
-          "A Provider is a self-contained integration package: metadata and configuration schema, auth conventions, reusable domain code, thin Skill adapters, optional page Context, and reference material. Core loads Providers from `providers_root` and exposes provider-qualified Skills for runtime dispatch.",
+          "A Provider is a self-contained package owning PROVIDER.md, provider.schema.json, optional runtime-api.json, dbschema.json, ui/, api/, reusable domain code, thin Skill adapters, and optional assistant_context. Core discovers packages from providers_root and enforces shared security boundaries.",
         points: [
-          "Providers keep platform-specific auth and workflow logic out of the core.",
-          "Reusable API and business operations live in an importable Provider package while Skills stay readable, explicit, and thin.",
-          "Explicit callable entrypoints receive scoped runtime Context without duplicating domain rules in protocol adapters.",
-          "Webhook and channel access can target the same provider-qualified execution layer."
+          "Providers keep platform-specific auth, schemas, and workflows strictly outside Core.",
+          "Chat Skills (provider_context) and HTTP APIs share one domain service, cache, and permission boundary.",
+          "Explicit file.py:callable entrypoints and declarative manifests eliminate duplicated plumbing.",
+          "Both personal Access Token webhooks (Authorization: Bearer) and robot-profile webhooks (X-AtlasClaw-SK) target the same provider-qualified skills."
         ]
       },
       valuePanel: {
         title: "What the enterprise gets",
         description:
-          "This model is not just about connecting APIs. It creates one governed AI execution layer above existing systems.",
+          "Build once on Core governance instead of re-implementing auth, RBAC, model gateways, and audit for every AI project.",
         points: [
-          "One multi-user agent layer instead of repeated personal integrations.",
-          "A reusable way to add AI capability into existing enterprise products.",
-          "Clearer boundaries for access control, audit, and system ownership."
+          "One multi-user runtime serving embedded assistants, IM bots, APIs, and extension workspaces.",
+          "Consistent model routing, real Key × Model token visibility, and encrypted credential management.",
+          "Clear ownership boundaries between Core platform engineering and domain Provider teams."
         ]
       },
       cta: {
-        title: "Build your own provider",
+        title: "Build on the Provider Extension Platform",
         description:
-          "Use the SmartCMP and Jira examples as reference points, then package your own platform with provider metadata, configuration schema, reusable domain operations, and thin Skill adapters. Contributions of new system integrations are welcome in the atlasclaw-providers repository.",
+          "Study SmartCMP, Ops Advisory, Document Audit, and Jira as blueprints, then package your own integration with declarative manifests and thin Skill adapters.",
         href: "/en/docs/providers/",
-        secondaryHref: repoLinks.providers,
-        secondaryLabel: "Contribute integrations on GitHub"
+        secondaryHref: repoLinks.providerExtensions,
+        secondaryLabel: "Read Provider Extension docs"
       }
     },
     embedded: {
       title: "Transform Existing Systems with an Embedded AI Agent | AtlasClaw",
       description:
-        "Embed AtlasClaw as an enterprise AI assistant in your existing systems. Add context-aware help and AI Agent capabilities without rebuilding your applications.",
+        "Embed AtlasClaw as a context-aware enterprise AI assistant in existing systems via independent menu, floating UI, or config surface (surface=config) with isolated host-cookie sessions and zero backend rewrite.",
       keywords: [
         "AI assistant",
         "enterprise AI assistant",
@@ -1424,8 +1492,8 @@ export const siteContent = {
         "AI agent for enterprise systems",
         "context-aware AI assistant",
         "enterprise AI agent",
-        "AI assistant for business applications",
-        "AtlasClaw"
+        "host-cookie session isolation",
+        "AtlasClaw embedded mode"
       ],
       socialImage: {
         path: "/og/embedded-mode.png",
@@ -1435,40 +1503,40 @@ export const siteContent = {
         eyebrow: "Embedded Mode",
         title: "Transform your existing systems with an embedded AI Agent.",
         description:
-          "Without rebuilding your existing systems, embed AtlasClaw as an enterprise AI assistant to add context-aware help, cross-system intelligence, and governed Agent actions.",
+          "Without rebuilding your existing systems, embed AtlasClaw as an enterprise AI assistant with context-aware help, isolated host-cookie sessions, cross-system intelligence, and governed Agent actions.",
         primaryLabel: "See the architecture",
         secondaryLabel: "Explore access modes",
         guideLabel: "Read integration guide",
-        status: "Expanded in v1.0.0"
+        status: "Isolated host-cookie & config surface"
       },
       surfaces: {
-        eyebrow: "Two access modes",
-        title: "One AtlasClaw Agent, available through two access points.",
+        eyebrow: "Embedded surfaces",
+        title: "One AtlasClaw Agent, available across menu, floating, and config surfaces.",
         description:
-          "Independent menu access and the floating interface are two ways to reach the same AtlasClaw Agent. An enterprise system can use either one or both without duplicating the AtlasClaw integration.",
+          "Independent menu access, the context-aware floating assistant, and the embedded configuration surface (surface=config) reach the same governed AtlasClaw runtime under isolated host-cookie authentication.",
         items: [
           {
             number: "01",
-            title: "Independent menu access",
-            subtitle: "Full-page access to the same AtlasClaw Agent",
+            title: "Independent menu & config surfaces",
+            subtitle: "Full workspace (surface=menu) and host-embedded config (surface=config)",
             description:
-              "Add an independent menu entry that opens AtlasClaw as a full conversational workspace. It is another access point to the same AtlasClaw Agent, not a separate AtlasClaw implementation.",
+              "Open AtlasClaw as a full conversational workspace from your host menu, or embed configuration views with surface=config and opt-in auto_height=1 plus ?lang= locale override.",
             points: [
-              "Full chat and workspace experience",
+              "Full chat, attachments, and workspace experience",
               "No page Context bridge required",
-              "Ideal for cross-system work"
+              "Isolated from standalone local JWT sessions"
             ]
           },
           {
             number: "02",
             title: "Floating Assistant",
-            subtitle: "Help that follows the current page",
+            subtitle: "Help that follows the current page (surface=floating)",
             description:
               "Open a compact assistant above the current system page. A small message bridge publishes normalized page changes so AtlasClaw can refresh Context without exposing internal session or business payloads.",
             points: [
               "Compact launcher and overlay lifecycle",
-              "Dynamic page Context and object actions",
-              "Ideal for in-place analysis and operations"
+              "Dynamic page Context, OS attributes, and object actions",
+              "Ideal for in-place analysis and governed operations"
             ]
           }
         ]
@@ -1487,11 +1555,11 @@ export const siteContent = {
           },
           {
             label: "Understands your system",
-            value: "Routes, objects, Domain Skills, and object actions"
+            value: "Routes, objects, OS/software attributes, Domain Skills, and object actions"
           },
           {
             label: "Reuses what exists",
-            value: "Current APIs, Cookie identity, RBAC, workflows, and audit"
+            value: "Current APIs, isolated host-cookie identity, RBAC, workflows, and audit"
           }
         ]
       },
@@ -1499,27 +1567,27 @@ export const siteContent = {
         eyebrow: "SmartCMP reference",
         title: "AtlasClaw understands the current page, its business object, and available actions.",
         description:
-          "SmartCMP keeps its existing architecture. Its AtlasClaw Provider matches supported routes, resolves the visible object through existing APIs, and reuses Domain Skill action builders for floating Context and normal Chat. The routes below are representative examples from the broader v1.0.0 coverage.",
+          "SmartCMP keeps its existing architecture. Its AtlasClaw Provider matches supported routes, resolves the visible object through existing APIs, projects OS/software attributes for cross-provider lifecycle checks, and reuses Domain Skill action builders for floating Context and normal Chat.",
         referenceLabel: "Read the editor-assistance contract",
         referenceHref: repoLinks.editorAssistance,
         primaryCaption:
-          "A VM detail route resolves to virtual_machine and smartcmp:resource. The resource Domain Skill exposes Open, Analyze, and Operations without requiring SmartCMP to send a resource DTO.",
+          "A VM detail route resolves to virtual_machine and smartcmp:resource. The resource Domain Skill exposes Open, Analyze, and Operations while projecting OS attributes for Ops Advisory checks—without SmartCMP sending a resource DTO.",
         secondaryCaption:
-          "An alert detail route resolves to alarm_alert and smartcmp:alarm. The alarm Domain Skill offers Analyze plus status-valid Mute, Resolve, or Reopen actions.",
+          "An alert detail route resolves to alarm_alert and smartcmp:alarm. The alarm Domain Skill offers enriched Analyze (dependency metrics + ES task logs) plus state-valid Mute, Resolve, or Reopen (muted alerts only; resolved alerts cannot be reopened).",
         routes: [
           {
             label: "Virtual machine",
             path: "/main/virtual-machines/{resource_id}/details",
             object: "virtual_machine",
             skill: "smartcmp:resource",
-            actions: "Open · Analyze · Operations"
+            actions: "Open · Analyze · Operations · OS Context"
           },
           {
             label: "Alarm alert",
             path: "/main/alarm-activity-management/alarm-triggered/edit/{alert_id}",
             object: "alarm_alert",
             skill: "smartcmp:alarm",
-            actions: "Analyze · Mute · Resolve · Reopen"
+            actions: "Analyze · Mute · Resolve · Reopen (muted only)"
           },
           {
             label: "Service request",
@@ -1589,18 +1657,18 @@ export const siteContent = {
         description:
           "Your enterprise system only adds access points and page lifecycle events. AtlasClaw and its configured Provider supply the intelligence while the existing architecture remains in place.",
         common: {
-          title: "For both surfaces",
+          title: "For embedded surfaces",
           points: [
             "Embed AtlasClaw in the enterprise system's signed-in browser session.",
-            "Share the enterprise system Cookie so Provider calls use the same user identity and upstream permissions.",
+            "Share the enterprise system Cookie; embedded requests ignore ambient standalone local JWT cookies and scope non-default tenant usernames as <tenant>:<subject>.",
             "Keep AtlasClaw session keys, Provider configuration, and business DTOs out of cross-window messages."
           ]
         },
         menu: {
-          title: "Independent menu access",
+          title: "Independent menu & config",
           points: [
-            "Add an independent AtlasClaw entry in the enterprise system navigation.",
-            "Load the full AtlasClaw interface through that menu route.",
+            "Open /atlasclaw/?embedded=1&surface=menu for full chat or surface=config&auto_height=1 for embedded config.",
+            "Pass ?lang= when the host system controls UI language.",
             "No page event protocol is required."
           ]
         },
@@ -1614,15 +1682,15 @@ export const siteContent = {
         }
       },
       identity: {
-        eyebrow: "Identity and continuity",
-        title: "AtlasClaw acts as the same signed-in user.",
+        eyebrow: "Identity and session isolation",
+        title: "AtlasClaw acts strictly as the host system's signed-in user.",
         description:
-          "Embedded authentication is Cookie-based, so Provider access shares the enterprise system's browser session and remains subject to the signed-in user's real permissions. Menu and floating surfaces can also share the active AtlasClaw Chat session; the embedding page never receives the internal session key.",
+          "Embedded authentication relies strictly on the enterprise system's host_cookie—ignoring any standalone local admin JWT cookie present in the same browser and returning inline 403 responses (no-store) rather than 302 login redirects on failure. Menu and floating surfaces can share the active AtlasClaw Chat session without exposing internal session keys to the host page.",
         signals: [
-          "Enterprise system Cookie identity",
-          "Provider-side user permissions",
-          "Shared active Chat session",
-          "No session key in embedding messages"
+          "Isolated host-cookie session",
+          "Tenant-scoped usernames",
+          "Inline 403 on embed auth failure",
+          "No session key in host messages"
         ]
       },
       boundary: {
@@ -1640,22 +1708,22 @@ export const siteContent = {
           {
             question: "What is an embedded AI assistant?",
             answer:
-              "An embedded AI assistant is available inside the enterprise application people already use. AtlasClaw provides independent menu access and a floating assistant so users can ask questions, understand the current page, and take governed actions without switching to a separate AI product."
+              "An embedded AI assistant runs directly inside the enterprise application people already use. AtlasClaw provides independent menu access (surface=menu), a context-aware floating assistant (surface=floating), and an embedded configuration view (surface=config) so users can analyze the current page and execute governed actions without switching tools."
           },
           {
             question: "Can AtlasClaw add an AI assistant without rebuilding the application?",
             answer:
-              "Yes. The existing system keeps its backend, APIs, workflows, and audit model. A light integration adds the AtlasClaw access surfaces and, for the floating assistant, publishes normalized page changes for dynamic Context matching."
+              "Yes. The existing system keeps its backend, APIs, workflows, and audit model. A light integration adds the AtlasClaw iframe surface and, for the floating assistant, publishes normalized page changes for dynamic Context matching."
           },
           {
             question: "How does the context-aware AI assistant understand the current page?",
             answer:
-              "The enterprise system publishes a normalized route change. The configured Provider matches that route to a business object, retrieves current data through existing APIs, and exposes the relevant Domain Skill and object actions to AtlasClaw."
+              "The enterprise system publishes a normalized route change. The configured HostApp Provider matches that route to a business object, retrieves live data through existing APIs, and exposes the owning Domain Skill, safe attributes, and state-valid object actions to AtlasClaw."
           },
           {
-            question: "Does the embedded AI Agent reuse existing user permissions?",
+            question: "Does the embedded AI Agent isolate host-cookie sessions from standalone logins?",
             answer:
-              "Yes. Cookie-based authentication shares the signed-in browser session, so Provider calls remain subject to the user's existing permissions, workflows, confirmations, and audit controls. Internal AtlasClaw session keys are not exposed to the embedding page."
+              "Yes. Embedded requests authenticate strictly from the enterprise system's host_cookie, ignore ambient standalone local JWT cookies, scope non-default tenant usernames as <tenant>:<subject>, and never expose internal AtlasClaw session keys to the embedding page."
           }
         ]
       },
@@ -1668,87 +1736,99 @@ export const siteContent = {
       }
     },
     docs: {
-      title: "AtlasClaw Docs | Enterprise AI Agent Framework",
+      title: "AtlasClaw Docs | Enterprise AI Agent Framework & Provider Extension Guides",
       description:
-        "Curated AtlasClaw docs covering the open source enterprise AI agent framework, provider-based integrations, Skills, webhook AI integration, and deployment.",
+        "Curated AtlasClaw guides covering zero-token Getting Started, Provider Extension Platform, SmartCMP, Ops Advisory, Document Audit, deployment, and high availability.",
+      keywords: [
+        "AtlasClaw documentation",
+        "AtlasClaw getting started",
+        "AtlasClaw Provider Extension Platform",
+        "AtlasClaw deployment guide"
+      ],
       hero: {
         eyebrow: "Docs",
-        title: "A focused guide into the AtlasClaw codebase and model.",
+        title: "A focused guide into the AtlasClaw codebase, extension platform, and deployment model.",
         description:
-          "The website keeps the learning path focused. The repositories keep the deeper implementation detail."
+          "The website keeps the learning path clear. The versioned documentation and repositories carry the complete operational reference."
       },
       items: [
         {
           title: "Getting Started",
           description:
-            "What AtlasClaw is, how the repos fit together, and the shortest path to a local run.",
+            "Zero-token startup, required runtime secrets, repository roles, and live Web UI model setup.",
           href: "/en/docs/getting-started/"
         },
         {
-          title: "Providers",
+          title: "Providers & Extensions",
           description:
-            "How AtlasClaw packages integrations as versioned metadata, reusable domain code, thin Skills, optional Context, and references.",
+            "How AtlasClaw packages integrations with schemas, Skills, UI extensions, HTTP APIs, shared cache, and managed storage.",
           href: "/en/docs/providers/"
         },
         {
-          title: "Deployment",
+          title: "Deployment & Security",
           description:
-            "How embedded, standalone, and minimal HA runtime modes differ and what configuration anchors them.",
+            "Embedded, standalone, and MySQL HA runtime modes, required encryption secrets, and provider database migrations.",
           href: "/en/docs/deployment/"
         },
         {
           title: "Full Documentation",
           description:
-            "Open the versioned installation, administration, user, Core, Provider, and reference documentation.",
+            "Open the bilingual Docusaurus manuals for installation, administration, Provider Management, user guides, Core, and Providers.",
           href: repoLinks.docs
         }
       ],
       repoCards: [
         {
           title: "atlasclaw",
-          description: "Core runtime, API layer, agent engine, sessions, tools, and docs.",
+          description: "Core runtime, API layer, agent engine, Provider Extension Host, sessions, tools, and Quick Start guides.",
           href: repoLinks.core
         },
         {
           title: "atlasclaw-providers",
-          description: "Reusable provider packages and reference implementations.",
+          description: "Reusable provider packages including SmartCMP, Ops Advisory, Document Audit (audit-report), Markdown Vault, and Jira.",
           href: repoLinks.providers
         },
         {
           title: "atlasclaw-doc",
-          description: "Versioned Docusaurus documentation for installation, operations, Core, and Provider integrations.",
+          description: "Bilingual Docusaurus documentation for installation, operations, Core, Provider Extensions, and concrete Providers.",
           href: repoLinks.docs
         },
         {
           title: "atlasclaw-web",
-          description: "This website and the GitHub Pages deployment target.",
+          description: "This static Astro website and GitHub Pages deployment target for atlasclaw.ai.",
           href: repoLinks.website
         }
       ]
     },
     gettingStarted: {
-      title: "Getting Started with AtlasClaw Enterprise AI Agent Framework",
+      title: "Getting Started with AtlasClaw | Zero-Token Startup & Quick Start",
       description:
-        "Getting started with AtlasClaw, the open source enterprise AI agent framework, its repositories, provider-based integrations, and a minimal local setup.",
+        "Deploy AtlasClaw with zero pre-configured LLM tokens: provision required JWT and encryption secrets, start Core, configure your first model in Web UI, and test connectivity live.",
+      keywords: [
+        "AtlasClaw quick start",
+        "tokenless startup AI agent",
+        "AtlasClaw installation",
+        "enterprise AI agent setup"
+      ],
       intro:
-        "AtlasClaw gives teams a practical way to build one multi-user AI agent and conversational execution layer across existing enterprise systems.",
+        "AtlasClaw supports zero-token startup: provision required runtime secrets, boot Core first, sign in to the Web UI, add your first model in Model Management (/models), click Test Connection, and chat immediately without restarting.",
       repos: [
         {
           name: "atlasclaw",
           description:
-            "Core runtime: API layer, agent engine, session/memory, built-in tools, workflow orchestration, and the main docs.",
+            "Core runtime: API layer, agent engine, Provider Extension Host, Provider Management, sessions, and Quick Start guides.",
           href: repoLinks.core
         },
         {
           name: "atlasclaw-providers",
           description:
-            "Provider packages, starter patterns, and reference implementations such as Jira and SmartCMP.",
+            "Provider packages and reference implementations including SmartCMP, Ops Advisory, Document Audit (audit-report), Markdown Vault, and Jira.",
           href: repoLinks.providers
         },
         {
           name: "atlasclaw-doc",
           description:
-            "Versioned installation, administration, user, Core, Provider integration, and reference documentation.",
+            "Bilingual installation, administration, user, Core, Provider Extension Platform, and reference documentation.",
           href: repoLinks.docs
         },
         {
@@ -1759,158 +1839,194 @@ export const siteContent = {
         }
       ],
       steps: [
-        "Create a Python virtual environment in the `atlasclaw` repo.",
-        "Install the core dependencies from `requirements.txt`.",
-        "Point `providers_root` at the external providers repo.",
-        "Configure an LLM provider in `atlasclaw.json`.",
-        "Start the FastAPI service and open the web UI."
+        "Create a Python virtual environment in atlasclaw and install requirements.txt (or run the official Docker quick-install script).",
+        "Generate and export required runtime secrets: ATLASCLAW_JWT_SECRET and ATLASCLAW_ENCRYPTION_KEY (no built-in defaults).",
+        "Point providers_root at atlasclaw-providers/providers with model.tokens: [] for tokenless startup.",
+        "Start FastAPI, confirm GET /api/health is healthy, and sign in to the Web UI.",
+        "Open /models, pick a preset (OpenCode, OpenRouter, DeepSeek, OpenAI, Anthropic, Gemini, Qwen, Ollama, vLLM, or Custom), click Test Connection, and save—zero restart needed."
       ],
       commands: [
-        "python3 -m venv .venv",
-        "source .venv/bin/activate",
+        "python3 -m venv .venv && source .venv/bin/activate",
         "pip install -r requirements.txt",
-        "uvicorn app.atlasclaw.main:app --reload --host 0.0.0.0 --port 8000"
+        "export ATLASCLAW_JWT_SECRET=\"$(openssl rand -hex 32)\"",
+        "export ATLASCLAW_ENCRYPTION_KEY=\"$(openssl rand -base64 32 | tr -d '\\n')\"",
+        "ATLASCLAW_CONFIG=./atlasclaw.json uvicorn app.atlasclaw.main:app --host 0.0.0.0 --port 8000"
       ],
       configSnippet: `{
   "providers_root": "../atlasclaw-providers/providers",
   "model": {
-    "primary": "kimi/kimi-k2.5",
-    "temperature": 0.7,
-    "providers": {
-      "kimi": {
-        "base_url": "\${ANTHROPIC_BASE_URL}",
-        "api_key": "\${ANTHROPIC_API_KEY}",
-        "api_type": "anthropic"
-      }
+    "tokens": []
+  },
+  "auth": {
+    "enabled": true,
+    "provider": "local",
+    "jwt": {
+      "secret_key": "\${ATLASCLAW_JWT_SECRET}"
     }
   }
 }`,
       references: [
+        { label: "Zero-to-Conversation Quick Start", href: repoLinks.quickstart },
         { label: "Core README", href: repoLinks.architecture },
         { label: "Providers README", href: repoLinks.providerGuide },
         { label: "Full documentation", href: repoLinks.docs }
       ]
     },
     providers: {
-      title: "AtlasClaw Providers | Skills and Enterprise AI Integrations",
+      title: "AtlasClaw Provider Extension Platform | UI, HTTP, Cache & Managed Storage",
       description:
-        "AtlasClaw Provider structure, Skill model, provider-qualified naming, webhook AI integration, SmartCMP, Jira, and enterprise AI integration references.",
+        "Learn how AtlasClaw Providers package schemas, Skills, UI extensions, HTTP APIs, shared DB caching, Core-managed relational storage, and role-scoped permissions.",
+      keywords: [
+        "AtlasClaw Provider Extension Platform",
+        "provider.schema.json",
+        "runtime-api.json",
+        "dbschema.json",
+        "Ops Advisory",
+        "Document Audit",
+        "SmartCMP Provider"
+      ],
       intro:
-        "Providers are AtlasClaw's integration boundary. Each Provider packages target-system metadata, configuration and auth contracts, reusable domain operations, thin Skills, optional page Context, and the references needed to keep enterprise AI integrations understandable.",
+        "Providers are AtlasClaw's modular integration and application boundary. Beyond chat Skills and page Context, the Provider Extension Platform lets any package contribute sandboxed UI pages, typed HTTP APIs, pinned Agent Host runs, Core-managed model bridges, cluster-shared caching, and Core-managed relational tables.",
       structure: `providers/<provider-name>/
 ├── PROVIDER.md
-├── provider.schema.json
+├── provider.schema.json        # catalog, auth, extensions.ui/cache, permissions
+├── runtime-api.json            # optional HTTP route manifest (JSON / binary)
+├── dbschema.json               # optional Core-managed relational schema & ACLs
 ├── README.md
 ├── pyproject.toml              # optional importable package
-├── assets/                     # optional static assets
+├── assets/                     # optional icons & static assets
+├── ui/                         # optional sandboxed left-nav UI extension
+├── api/                        # optional async HTTP handlers
+├── db/                         # optional SQLAlchemy TABLES definitions
 ├── src/<provider_package>/     # optional reusable domain code
-├── assistant_context/          # optional page Context
+├── assistant_context/          # optional page Context routes & resolver
 └── skills/
-    ├── <skill-a>/
-    │   ├── SKILL.md
-    │   ├── scripts/
-    │   └── references/
-    └── <skill-b>/`,
+    └── <skill>/
+        ├── SKILL.md
+        ├── scripts/
+        └── references/`,
       points: [
-        "The provider owns how AtlasClaw identity becomes provider-native target-system auth.",
-        "Reusable authentication, API, typed model, and business operations belong in the importable Provider package.",
-        "Skills stay human-readable and thin while binding to explicit `file.py:callable` entrypoints.",
-        "Optional `assistant_context` routes resolve the current enterprise-system page without accepting business DTOs from the host.",
-        "Provider-qualified naming avoids collisions across integrations.",
-        "Callable results may carry small trace-bound continuation metadata, while public evidence remains visible to the Agent and user."
+        "Extension-only packages (extension_only: true, like Ops Advisory) activate an implicit default instance automatically; opt-in packages (requires_config_entry: true, like Document Audit) load only when explicitly configured in atlasclaw.json.",
+        "In-process Skill callables (file.py:callable) can declare provider_context (Host API 1.1) to share the exact same host.cache, host.db, and Core-routed model bridges as HTTP handlers.",
+        "Core-managed bridges (run_text, multi-image run_visual, optional-web-search run_grounded_text) enforce Provider Management model policies and never expose raw API keys.",
+        "Providers declaring runtime.operation_permissions and runtime.role_resource_scope render localized toggles and resource assignment UI directly in Role Management.",
+        "Provider-qualified naming (provider:skill) prevents collisions across chat, personal-token webhooks, and robot-profile webhooks."
       ],
       naming: `{
   "providers_root": "../atlasclaw-providers/providers",
+  "service_providers": {
+    "audit-report": {
+      "default": {}
+    }
+  },
   "webhook": {
     "systems": [
       {
+        "system_id": "ci-bot",
+        "sk_env": "ATLASCLAW_WEBHOOK_SK_CI_BOT",
         "allowed_skills": ["jira:jira-issue"]
       }
     ]
   }
 }`,
       examples: [
+        { label: "Provider Extension Platform guide", href: repoLinks.providerExtensions },
         { label: "SmartCMP reference architecture", href: repoLinks.smartCmp },
-        { label: "Jira provider example", href: repoLinks.jira },
+        { label: "Ops Advisory (EOL/EOS/CVE) docs", href: repoLinks.opsAdvisoryDocs },
+        { label: "Document Audit (audit-report) docs", href: repoLinks.auditReportDocs },
         { label: "Provider loading reference", href: repoLinks.providerLoading }
       ]
     },
     deployment: {
-      title: "AtlasClaw Deployment | Multi-User Enterprise AI Agent",
+      title: "AtlasClaw Deployment | Security Hardening, Embedded Mode & MySQL HA",
       description:
-        "AtlasClaw deployment modes, minimal high availability, independent menu access, floating AI assistance, Cookie identity, SSO/RBAC, Channels, and Provider runtime wiring.",
+        "Deploy AtlasClaw in embedded, standalone, or shared MySQL HA mode with mandatory runtime secrets, AES-256-GCM encryption, provider database initialization, and long-connection IM channels.",
+      keywords: [
+        "AtlasClaw deployment",
+        "AtlasClaw high availability MySQL",
+        "ATLASCLAW_ENCRYPTION_KEY",
+        "provider_db_init",
+        "enterprise AI agent deployment"
+      ],
       intro:
-        "AtlasClaw supports embedded access and a standalone multi-user AI agent layer. Standalone deployments can run on one node or use the minimal v1.0.0 HA runtime when explicit shared-state, routing, and Channel constraints are met.",
+        "AtlasClaw supports embedded host integration and standalone multi-user deployments on a single node or a shared-MySQL HA cluster. Production deployments require explicit external JWT and encryption secrets and run Core and Provider migrations before application nodes start.",
       modes: [
         {
           title: "Embedded deployment",
           description:
-            "Expose the same Agent through an independent menu entry and an optional Context-aware floating assistant. Both share the enterprise-system Cookie identity; only the floating interface needs the strict page-change bridge."
+            "Expose the same Agent via surface=menu, surface=floating, and surface=config (auto_height=1). Embedded requests isolate host_cookie sessions from standalone local JWT cookies and scope non-default tenant usernames cleanly."
         },
         {
           title: "Standalone deployment",
           description:
-            "Best when the enterprise needs one SSO-backed multi-user AI agent entry point above multiple systems. A single node supports both long-connection and webhook Channel modes."
+            "Best when the organization needs one SSO- and RBAC-governed multi-user AI platform across Web chat, Provider UI extensions, IM channels, and webhooks."
         },
         {
           title: "High-availability runtime",
           description:
-            "Runs multiple application nodes against shared MySQL and an initialized shared Workspace, with stable node IDs and sticky routing for each authenticated user."
+            "Runs multiple application nodes against shared MySQL (pool_pre_ping: true, pool_recycle: 1800 by default) and a shared Workspace, with cluster-shared extension caching, stable node IDs, and sticky routing."
         }
       ],
       config: `{
   "providers_root": "../atlasclaw-providers/providers",
+  "database": {
+    "type": "mysql",
+    "pool_pre_ping": true,
+    "pool_recycle": 1800
+  },
   "service_providers": {
-    "jira": {
-      "cloud": {
-        "base_url": "https://company.atlassian.net",
-        "token": "\${JIRA_API_TOKEN}"
-      }
-    },
     "smartcmp": {
       "prod": {
-        "base_url": "https://cmp.corp.com/platform-api",
-        "cookie": "\${CMP_COOKIE}"
+        "base_url": "\${CMP_URL}",
+        "auth_type": "user_token"
       }
+    },
+    "audit-report": {
+      "default": {}
     }
   }
 }`,
-      haConfig: `alembic upgrade head
+      haConfig: `# Required secrets (store in chmod 600 atlasclaw.env; no built-in defaults)
+ATLASCLAW_JWT_SECRET=<openssl-rand-hex-32>
+ATLASCLAW_ENCRYPTION_KEY=<openssl-rand-base64-32>
+
+# One-time migrations before starting HA nodes
+alembic upgrade head
+python scripts/provider_db_init.py --config atlasclaw.json
 
 ATLASCLAW_ENABLE_HA=true
 ATLASCLAW_HA_NODE_ID=<unique-node-id>
 ATLASCLAW_RUN_AGENT_HEARTBEAT=false`,
       haNotes: [
-        "Use shared MySQL; SQLite is not an HA database. Initialize the shared Workspace and run migrations once before application nodes start.",
-        "Assign every instance a stable unique node ID and configure the upstream proxy to keep each authenticated user's requests on one node.",
-        "Set `ATLASCLAW_RUN_AGENT_HEARTBEAT=true` on at most one node when singleton Agent Heartbeat work is enabled.",
-        "Keep each node's process-owned Token Health, Heartbeat state, and working runtime directory local to that node.",
-        "HA accepts only registered long-connection Channel modes. Webhook modes are rejected, and Channel ownership does not automatically transfer after permanent node failure."
+        "Use shared MySQL (pool_pre_ping and pool_recycle enabled by default); SQLite is for single-node deployments. Run alembic upgrade head and scripts/provider_db_init.py once before nodes start.",
+        "Provision non-empty ATLASCLAW_JWT_SECRET and ATLASCLAW_ENCRYPTION_KEY on every node; use python -m app.atlasclaw.db.reencrypt_secrets --check|--apply when upgrading legacy default-key databases.",
+        "Assign every instance a stable unique node ID and configure upstream sticky routing per authenticated user.",
+        "Set ATLASCLAW_RUN_AGENT_HEARTBEAT=true on at most one node when singleton Agent Heartbeat work is enabled.",
+        "HA accepts only registered long-connection Channel modes (Feishu, WeCom, DingTalk). Webhook Channel modes are rejected in HA, and Channel ownership does not fail over automatically after permanent node loss."
       ],
       notes: [
-        "Use `providers_root` to load provider folders from the external providers repository.",
-        "Keep secrets in environment variables, not committed JSON.",
-        "Embedded access uses the enterprise-system Cookie identity. Independent menu access only needs an Enterprise System route; the floating interface additionally sends normalized path, nonce, and generation.",
-        "Keep Context resolution and object actions inside AtlasClaw and Providers rather than sending business DTOs or calling Agent and Tool APIs from Enterprise System code.",
-        "Use webhook mode for fire-and-forget system-to-system invocation with constrained Skills in a single-node deployment; HA rejects webhook Channel modes.",
-        "Keep target-platform auth and audit in the provider and the downstream platform."
+        "Zero-token startup lets you boot with model.tokens: [] and configure models live in /models with Test Connection.",
+        "Keep secrets in 0600 environment files, never committed JSON; user provider tokens persist encrypted with AES-256-GCM in user_provider_configs.",
+        "Webhook secret env vars fail closed on unexpanded ${...} placeholders, unset variables, or example secrets.",
+        "Embedded access relies strictly on host_cookie; keep Context resolution and object actions inside AtlasClaw and Providers.",
+        "Use Provider Management (/admin/providers) to control global provider activation and three-tier model routing without restarting nodes."
       ],
       references: [
+        { label: "Zero-to-Conversation Quick Start", href: repoLinks.quickstart },
+        { label: "Upgrade & Secret Migration Guide", href: repoLinks.upgradeGuide },
         { label: "Embedded Agent overview", href: "/en/embedded-agent/" },
-        { label: "Embedded integration reference", href: repoLinks.embeddedDocs },
         { label: "High-availability configuration", href: repoLinks.haGuide },
-        { label: "Core repo README", href: repoLinks.architecture },
-        { label: "Provider loading reference", href: repoLinks.providerLoading }
+        { label: "Provider Extension Platform", href: repoLinks.providerExtensions }
       ]
     }
   },
   zh: {
     meta: {
       siteName: "AtlasClaw",
-      defaultTitle: "AtlasClaw | 企业级开源 AI Agent 框架",
+      defaultTitle: "AtlasClaw | 企业级开源 AI Agent 框架与 Provider 扩展平台",
       defaultDescription:
-        "AtlasClaw 是企业级开源 AI Agent 框架，支持多用户 AI Agent 部署、受控执行、权限治理、Provider 集成、Webhook AI 集成、SSO、RBAC 和企业受控大模型。",
-      footerTagline: "面向企业级跨系统受控执行的开源 AI Agent 框架。"
+        "AtlasClaw 是开源（Apache-2.0）企业级多用户 AI Agent 框架，内置 SSO/RBAC 权限治理、可插拔 Provider 扩展平台（UI 工作台、HTTP 运行时、集群共享缓存与核心托管存储）、三层模型路由、业务系统内嵌助手、操作系统/软件 EOL·EOS·CVE 分析与文档智鉴审核能力。",
+      footerTagline: "面向受控企业系统与可插拔行业应用的开源 AI Agent 框架。"
     },
     nav: {
       home: "首页",
@@ -1939,125 +2055,143 @@ ATLASCLAW_RUN_AGENT_HEARTBEAT=false`,
       rights: "AtlasClaw 官网内容，服务于 atlasclaw.ai"
     },
     home: {
-      title: "AtlasClaw | 企业级开源 AI Agent 框架",
+      title: "AtlasClaw | 企业级开源 AI Agent 框架与 Provider 扩展平台",
       description:
-        "AtlasClaw 是企业级开源 AI Agent 框架，帮助组织以多用户 AI Agent、受控执行、Provider 集成、Webhook AI 集成、SSO、RBAC 和企业受控大模型接入 AI 与企业系统。",
+        "AtlasClaw 是企业级开源多用户 AI Agent 框架，提供 SSO/RBAC、零 Token 启动、Provider 管理三层模型路由、Key x 模型真实 Token 统计、嵌入式上下文感知助手，以及 SmartCMP、Ops Advisory（OS/软件 EOS·EOL·ELS 与 CVE）和文档智鉴等参考 Provider 应用。",
+      keywords: [
+        "AtlasClaw",
+        "企业级开源 AI Agent 框架",
+        "多用户 AI Agent 平台",
+        "Provider 扩展平台",
+        "Provider 管理与模型路由",
+        "嵌入式 AI 助手",
+        "操作系统与软件 EOL EOS ELS CVE 分析",
+        "Ops Advisory",
+        "AtlasClaw 文档智鉴",
+        "本地离线文档脱敏",
+        "零 Token 启动大模型平台"
+      ],
       hero: {
-        eyebrow: "企业级开源 AI Agent 框架",
+        eyebrow: "企业级开源 AI Agent 平台",
         title: "Open Source Enterprise AI Agent Framework",
         subtitle:
-          "为多用户 AI Agent、受控执行、权限治理，以及真实企业 AI 技术应用而设计。",
+          "为多用户 AI Agent 部署、受控执行、业务系统内嵌智能与可插拔企业级 Provider 应用而生。",
         description:
-          "AtlasClaw 通过企业批准的模型提供文字与图片对话，结合基于 SSO 的访问、RBAC 权限治理，以及用于业务操作的 Skills 和 Provider 集成。图片分析需要兼容且已明确启用该能力的模型。",
+          "AtlasClaw 以轻核心承载 SSO/RBAC、零 Token 启动、三层模型路由、图片与文档附件对话及个人自助访问令牌，并通过版本化 Provider 扩展平台统一支撑嵌入式业务助手、Ops Advisory（OS/软件生命周期与 CVE）和文档智鉴等行业应用。",
         primaryCta: { label: "从核心仓库开始", href: repoLinks.core },
         secondaryCta: { label: "阅读架构说明", href: "/zh/architecture/" },
         panelTitle: "企业适配",
-        panelStatus: "开源项目",
+        panelStatus: "Apache-2.0 开源",
         signals: [
           {
             label: "多用户 AI Agent",
-            value: "统一部署，多人使用",
-            detail: "用一个企业级开源 AI Agent 框架统一服务组织用户，避免每个人单独配置。"
+            value: "统一部署，按账号严格隔离",
+            detail: "一套服务端服务全组织团队，会话、长期记忆、上传附件与 AES-256-GCM 加密的个人 Provider Token 按用户隔离。"
           },
           {
-            label: "通过 Skills 连接系统",
-            value: "Webhook 与 Provider 集成",
-            detail: "通过 Webhook AI 集成、Skills 和 Providers，让可观测、ITSM、OA、CRM、SmartCMP、Jira 等系统在既有边界内获得 AI 能力。"
+            label: "Provider 扩展平台",
+            value: "UI 工作台、HTTP API、共享缓存与托管 DB",
+            detail: "超越纯对话工具：支持左侧导航沙箱 UI、托管 HTTP 路由、跨节点共享缓存、核心托管关系存储与角色级细粒度权限。"
           },
           {
-            label: "企业安全与合规",
-            value: "SSO、RBAC 与管理员控制",
-            detail: "基于 SSO 和 RBAC 对接现有系统权限，管理员可批准企业受控大模型并控制 Agent 行为。"
+            label: "模型治理与真实用量",
+            value: "零 Token 启动、三层路由与 Key × 模型统计",
+            detail: "支持零预置密钥启动、Web UI 实时测试连接、按 Provider/Skill 三层绑定模型，并按 API Key × 模型统计真实调用与 Token。"
           },
           {
-            label: "多通道接入",
-            value: "从 IM 到 Agent 到系统",
-            detail: "把 IM 作为随时随地的访问入口。用户先通过 Slack、WhatsApp、飞书、企业微信、钉钉访问 AtlasClaw Agent，再由 Agent 执行 Skills 并访问企业系统。"
+            label: "多通道与 API 接入",
+            value: "Web、内嵌、飞书 / 企微 / 钉钉与 Webhook",
+            detail: "通过 Web 对话、业务系统内嵌页面、原生飞书/企业微信/钉钉机器人，以及个人访问令牌或 Robot Webhook 触达同一受控 Agent。"
           }
         ]
       },
       comparison: {
         eyebrow: "为什么企业场景需要 AtlasClaw",
-        title: "个人 Agent 解决个人问题，AtlasClaw 解决企业问题。",
+        title: "个人 Agent 解决个人效率，AtlasClaw 解决企业级治理与落地。",
         description:
-          "个人 Agent 适合个人工作流。AtlasClaw 面向多用户 AI Agent、受控执行、权限治理、Provider 集成、Webhook AI 集成和企业受控大模型。",
+          "个人 Agent 适合单机工作流；AtlasClaw 面向多用户隔离、权限受控执行、可复用 Provider 扩展应用、模型成本透明与合规审计边界。",
         items: [
           {
-            title: "多用户部署",
+            title: "多用户部署与隔离",
             personalLabel: "个人 Agent",
-            personalText: "每个人都要自己配置 Agent、工具和访问方式。",
+            personalText: "每个人都要单独安装配置 Agent、工具和访问方式，缺乏工作区隔离。",
             atlasLabel: "AtlasClaw",
-            atlasText: "组织内用户共享一个统一部署的多用户 AI Agent，而不是重复建设。"
+            atlasText: "一套统一部署的多用户 AI Agent 服务全组织团队，会话、记忆、附件与产物按用户物理隔离。"
           },
           {
-            title: "受控执行",
+            title: "权限与安全受控",
             personalLabel: "个人 Agent",
-            personalText: "执行行为难以统一治理，也更容易出现不安全操作。",
+            personalText: "脚本权限宽泛、密钥分散，容易越权执行或误改业务数据。",
             atlasLabel: "AtlasClaw",
-            atlasText: "执行行为受 SSO、RBAC 和权限治理约束，降低不安全操作风险。"
+            atlasText: "内置 SSO/RBAC、写操作显式确认、强制外部加密密钥与全用户自助访问令牌，全程守住权限与审计边界。"
           },
           {
-            title: "企业系统对接",
+            title: "企业系统与行业应用扩展",
             personalLabel: "个人 Agent",
-            personalText: "个人工具链很难自然映射到企业内部系统与传统软件。",
+            personalText: "零散脚本难以感知现有业务页面，也难以承载完整业务工作台。",
             atlasLabel: "AtlasClaw",
-            atlasText: "通过 Webhook AI 集成、Skill 执行和 Provider 集成，把可观测、ITSM、OA、CRM、SmartCMP、Jira 等企业系统和传统软件纳入 AI 能力层。"
+            atlasText: "标准化 Provider 扩展包统一封装 Schema、鉴权、Skills、页面 Context、HTTP API 与沙箱 UI，已落地 SmartCMP、Ops Advisory、文档智鉴与 Markdown Vault。"
           },
           {
-            title: "模型治理",
+            title: "模型路由与成本透明",
             personalLabel: "个人 Agent",
-            personalText: "模型接入通常是用户自己选择，难以满足企业治理要求。",
+            personalText: "员工各自配置外部模型 Key，账单不可控且缺乏能力与密钥治理。",
             atlasLabel: "AtlasClaw",
-            atlasText: "统一对接企业受控大模型与管理员批准的模型服务。"
+            atlasText: "管理员按 Provider、下属 Skill、独立 Skill 三层绑定企业受控模型，并按 API Key × 模型追踪真实调用次数与 Token 消耗。"
           }
         ]
       },
       features: {
-        eyebrow: "企业应用重点",
-        title: "AtlasClaw 从一开始就围绕企业核心诉求设计。",
+        eyebrow: "企业平台核心能力",
+        title: "一次部署公共底座，支撑多类企业 AI 应用。",
         description:
-          "它不是给单个用户堆工具，而是为了让企业级 AI Agent 应用真正落到产品页面、动态 Context、流程、权限治理和受控执行边界之内。",
+          "避免每个部门和业务系统重复开发认证、权限、模型网关与审计模块；在统一 Core 之上平滑接入内嵌助手、运维问答与行业审查工作台。",
         items: [
           {
-            title: "带实时 Context 的内嵌 Agent",
+            title: "带实时 Context 的业务系统内嵌",
             description:
-              "把 AtlasClaw 内嵌到现有业务系统，让用户可以通过独立菜单入口或紧凑悬浮界面访问同一个 AI 助手。"
+              "支持独立菜单、上下文感知悬浮助手与配置内嵌视图（surface=config），严格隔离 host-cookie 与独立本地会话，零后端重构。"
           },
           {
-            title: "多用户 AI Agent 部署",
+            title: "Provider 扩展平台（v1 / Host API 1.1）",
             description:
-              "用一个统一部署的多用户 AI Agent 服务组织内用户，而不是每个人各自折腾一套配置。"
+              "提供左侧导航沙箱 UI、最高 256 MiB / 二进制 HTTP 运行时、固定 Skill 的 Agent Host、跨节点共享缓存与 Core 托管关系数据库。"
           },
           {
-            title: "权限受控执行",
+            title: "Provider 管理与三层模型路由",
             description:
-              "所有动作都在 SSO、RBAC 和真实权限体系内执行，避免不安全操作越过企业边界。"
+              "支持零 Token 启动与 Web UI 热配置、Provider 全局热启停、Provider/Skill 三层模型策略以及按 Key × 模型拆分的真实用量统计。"
           },
           {
-            title: "基于 Skill 的多系统对接",
+            title: "多模态文档对话与个人访问令牌",
             description:
-              "通过 Webhook AI 集成、Skill 执行与 Provider 集成，把可观测、ITSM、OA、CRM、SmartCMP、Jira 等组织内系统和传统系统接进 AI 能力层。"
+              "对话支持图片与 PDF/DOCX/TXT/MD/CSV/JSON 文档附件、直出流式回复，所有活跃用户均可在 /account/tokens 自助管理个人 API 令牌。"
           },
           {
-            title: "企业受控模型接入",
+            title: "开箱即用的企业级参考 Provider",
             description:
-              "统一接入企业受控大模型与模型服务，而不是分散的个人模型配置。"
+              "覆盖 SmartCMP 云管运维、Ops Advisory（操作系统与软件 EOS/EOL/ELS 与 High/Critical CVE 分析）、文档智鉴（audit-report 本地离线脱敏审核）与 Markdown Vault。"
           }
         ]
       },
       modes: {
-        eyebrow: "部署模式",
-        title: "两种部署形态，同一种执行模型。",
+        eyebrow: "应用与部署形态",
+        title: "三大企业应用形态，共用同一套受控核心。",
         items: [
           {
-            title: "嵌入式 Agent 模式",
+            title: "业务系统内嵌助手",
             description:
-              "把同一个 AtlasClaw 助手通过独立菜单入口或悬浮界面带入企业系统。两者复用企业系统 Cookie 身份；悬浮界面可随页面变化进行动态 Context 匹配。"
+              "通过独立菜单、页面感知悬浮助手或配置内嵌页融入存量系统，复用宿主 Cookie 身份、上游 RBAC、审批工作流与审计体系。"
           },
           {
-            title: "独立 Agent 平台模式",
+            title: "独立多用户与多通道平台",
             description:
-              "把 AtlasClaw 作为多用户 AI Agent 层运行，用户在非嵌入式模式下通过 SSO 完成认证并访问系统。"
+              "以 SSO 和 RBAC 统一服务 Web 对话、原生飞书/企业微信/钉钉机器人、企业知识库，以及个人令牌与 Robot Webhook 自动化。"
+          },
+          {
+            title: "可插拔 Provider 扩展应用",
+            description:
+              "直接基于 Provider 扩展平台交付完整业务工作台——如零配置的 Ops Advisory 生命周期/CVE 核查，以及显式启用的文档智鉴本地脱敏审核工作台。"
           }
         ]
       },
@@ -2065,37 +2199,37 @@ ATLASCLAW_RUN_AGENT_HEARTBEAT=false`,
         eyebrow: "工作方式",
         title: "从用户意图到受控执行，路径始终清晰。",
         description:
-          "核心负责编排，Provider 负责系统侧合同与实现，这让整个执行路径既清楚又可靠。",
+          "Core 专注认证、权限、模型路由、托管存储与编排，Provider 承载系统合同与领域工作台。",
         items: [
-          "访问通道将请求送入 AtlasClaw Core。",
-          "Agent Engine 选择 Skill 并组织执行。",
-          "Provider 把工作翻译成目标系统操作。",
-          "企业系统继续作为鉴权与审计的最终真实来源。"
+          "Web、内嵌界面、飞书/企微/钉钉机器人、API 与 Webhook 请求统一进入 AtlasClaw Core。",
+          "Core 执行 SSO/RBAC 校验、Provider 全局启停检查与三层模型路由。",
+          "Provider 在用户或受限 Robot 权限下执行 Skills、HTTP 路由、共享缓存查询或托管数据库事务。",
+          "下游企业系统与 Core 合规审计记录共同构成可追溯的真实来源。"
         ]
       },
       paths: {
         eyebrow: "入口导航",
-        title: "按你最关心的角度进入 AtlasClaw。",
+        title: "按你最关心的角度深入了解 AtlasClaw。",
         items: [
           {
             title: "理解核心架构",
-            description: "看清通道、核心服务、Skills 与 Providers 如何形成统一执行模型。",
+            description: "看清 Core 服务、Provider 管理模型路由与 Provider 扩展平台如何协同。",
             href: "/zh/architecture/"
           },
           {
-            title: "研究 Provider 模型",
-            description: "理解 AtlasClaw 如何把集成能力组织成可复用的 Provider 边界。",
+            title: "研究 Provider 扩展平台",
+            description: "了解 Provider 如何声明 Schema、Skills、UI 扩展、HTTP API、共享缓存与托管数据库。",
             href: "/zh/docs/providers/"
           },
           {
-            title: "查看集成生态",
-            description: "区分当前能力、参考架构与未来生态方向，不混淆真实状态。",
+            title: "查看企业参考 Provider",
+            description: "浏览 SmartCMP、Ops Advisory（OS/软件 EOS·EOL·ELS 与 CVE）、文档智鉴、Markdown Vault 与 Jira。",
             href: "/zh/integrations/"
           },
           {
             title: "把 AtlasClaw 内嵌到业务系统",
             description:
-              "了解两种 Embedded 界面、Cookie 身份、动态 Context 匹配，以及实现深度互动所需的轻量企业系统桥接。",
+              "了解菜单、悬浮与配置三类内嵌界面、host-cookie 会话隔离、动态 Context 匹配与宿主对接要求。",
             href: "/zh/embedded-agent/"
           }
         ]
@@ -2735,7 +2869,7 @@ ATLASCLAW_RUN_AGENT_HEARTBEAT=false`,
               eyebrow: "SmartCMP",
               title: "请求字段契约降低云资源自动化失败率",
               body: [
-                "SmartCMP Provider 补充了 Compute/VM 申请字段规则。以 `systemDisk` 为例，该字段必须按对象提交，例如包含磁盘大小的 JSON 对象；不能写成数字或字符串，也不能移动到 `params` 下。"
+                "SmartCMP Provider 补充了 Compute/VM 申请字段规则。以 systemDisk 为例，该字段必须按对象提交，例如包含磁盘大小的 JSON 对象；不能写成数字或字符串，也不能移动到 params 下。"
               ],
               points: [
                 "系统盘、规格、镜像、网络、安全组等字段更贴近 SmartCMP 接口要求。",
@@ -3089,101 +3223,122 @@ ATLASCLAW_RUN_AGENT_HEARTBEAT=false`,
       ]
     },
     architecture: {
-      title: "企业级 AI Agent 架构 | AtlasClaw",
+      title: "企业级 AI Agent 架构与 Provider 扩展平台 | AtlasClaw",
       description:
-        "AtlasClaw 企业级 AI Agent 架构总览：轻核心编排、Provider 运行时、Skill 执行、Webhook AI 集成、受控执行和权限继承。",
+        "AtlasClaw 企业级 AI Agent 架构总览：轻核心编排、Provider 扩展平台（UI、HTTP、Agent Host、集群共享缓存与核心托管存储）、Provider 管理三层模型路由与权限继承。",
+      keywords: [
+        "企业级 AI Agent 架构",
+        "AtlasClaw 架构",
+        "Provider 扩展平台",
+        "Provider 管理模型路由",
+        "Host API 1.1",
+        "核心托管 Provider 存储",
+        "多用户 AI Agent RBAC"
+      ],
       hero: {
         eyebrow: "架构",
-        title: "这是一套面向企业系统，而不是个人 Agent 的架构。",
+        title: "这是一套面向企业系统与可插拔行业应用的架构，而不只是个人 Agent。",
         description:
-          "像 OpenClaw 这类个人 Agent 更偏向个人工具使用和用户自有配置。AtlasClaw 则把核心编排与 Provider 运行时合同分开，让多用户部署、受控执行、权限治理和企业系统边界能够在生产环境里成立。"
+          "个人 Agent 侧重单机工具链；AtlasClaw 将厂商无关的轻核心与版本化 Provider 扩展平台彻底分层，让多用户隔离、受控模型路由、嵌入式业务页面与合规审计边界在生产环境中稳定成立。"
       },
       principles: [
         {
-          title: "轻核心",
+          title: "轻核心，强治理",
           description:
-            "核心负责路由、上下文、会话、工具与执行编排，不吞并每个平台的业务规则。"
+            "Core 统一负责 SSO/RBAC、用户工作区隔离、会话与流式编排、三层模型路由、真实用量统计、密钥加密与 Host Services，不吸收各业务系统的领域规则。"
         },
         {
-          title: "强 Provider",
+          title: "完整 Provider 扩展平台",
           description:
-            "每个 Provider 都封装 SmartCMP、Jira、ITSM、可观测、OA、CRM 等目标系统的配置 schema、鉴权行为、可复用领域操作、薄 Skills、Context 与接口归一化。"
+            "Provider 可声明配置 Schema、鉴权、领域服务、薄 Skills、页面 Context，并进一步扩展沙箱 UI 页面、HTTP API、集群共享缓存与 Core 托管关系表（dbschema.json）。"
         },
         {
-          title: "权限继承",
+          title: "权限继承与密钥安全",
           description:
-            "AtlasClaw 传递真实用户身份边界，把授权与审计继续留在目标平台。"
+            "AtlasClaw 强制执行活跃角色与扩展操作权限并向下游传递真实用户身份；通过强制外部密钥与 AES-256-GCM 加密保护全部静态凭据。"
         }
       ],
       runtime: [
-        "访问通道包括 Web UI、嵌入面板、聊天平台与 Webhook AI 集成。",
-        "AtlasClaw Core 提供 API 层、会话服务、Provider Registry 与 Agent Engine。",
-        "Skill 执行交给理解目标平台鉴权和操作模型的 Provider。",
-        "外部企业系统仍然是执行落点与业务真实来源。"
+        "访问入口涵盖 Web UI、内嵌菜单/悬浮/配置界面、原生 IM 机器人（飞书、企微、钉钉）、个人访问令牌 API 与 Webhook。",
+        "AtlasClaw Core 提供 API 层、会话与附件管理、Provider 管理模型路由、Provider 扩展宿主与 Agent Engine。",
+        "Provider 承接 Skills、HTTP 端点、跨节点共享缓存、Core 托管数据库事务，以及由 Core 路由的文本/视觉/可选联网搜索模型桥接。",
+        "下游企业系统与 Core 合规日志共同保留可验证的执行审计记录。"
       ],
       comparison: [
         {
-          title: "为什么不是个人 Agent 架构？",
+          title: "为什么要建设统一的 Provider 扩展平台？",
           description:
-            "像 OpenClaw 这类个人 Agent 更适合个人效率场景。企业环境需要共享部署、受控访问、Provider 合同和系统侧审计边界，AtlasClaw 把这些要求显式建模。"
+            "借助声明式清单（provider.schema.json、runtime-api.json、dbschema.json），团队可以快速交付 Ops Advisory、文档智鉴等完整应用，无需重复编写登录、RBAC、连接池或模型网关。"
         },
         {
-          title: "为什么要 Provider Qualified Skills？",
+          title: "为什么采用三层 Provider 管理模型路由？",
           description:
-            "显式的 Provider 前缀避免技能冲突，让执行目标更清晰，也让 Webhook 调度更安全。"
+            "Core 按 Provider 实例、下属 Skill、独立 Skill 三层确定性解析允许与默认模型，支持跨模型阶段交接与按 Key × 模型真实记账，避免请求绕过企业批准的模型端点。"
         },
         {
-          title: "为什么要同时支持嵌入式和独立式？",
+          title: "为什么要隔离嵌入式 host-cookie 与独立登录会话？",
           description:
-            "有些团队需要在已有产品中加 AI 模块，有些团队需要统一的跨系统 Agent 入口。AtlasClaw 用同一套核心心智支持两种形态。"
+            "内嵌请求忽略独立登录遗留的本地 JWT Cookie，并按租户隔离用户名命名空间，确保内嵌用户身份始终与宿主系统当前登录态严格一致。"
         },
         {
-          title: "系统如何接入 LLM brains？",
+          title: "外部系统如何安全触发 AtlasClaw 自动化？",
           description:
-            "通过 Webhook 入口和 provider-qualified skills，现有系统可以把 AtlasClaw 作为 AI 执行层调用，让传统产品无需重建一套 Agent 栈也能获得 LLM 能力。"
+            "既支持管理员配置受限 Robot Profile（X-AtlasClaw-SK），也支持用户以个人自助访问令牌（Authorization: Bearer）触发已授权技能，均受严格 RBAC 约束。"
         }
       ]
     },
     integrations: {
-      title: "企业级 AI Agent Provider 集成 | AtlasClaw",
+      title: "企业级 AI Agent Provider 扩展平台与参考集成 | AtlasClaw",
       description:
-        "AtlasClaw 集成架构页面，说明如何通过 Provider 集成、Skills、Webhook AI 集成、SmartCMP、Jira 与受控执行连接企业系统。",
+        "了解 AtlasClaw Provider 扩展平台及企业参考实现：SmartCMP 云管、Ops Advisory（操作系统与软件 EOS/EOL/ELS 及 High/Critical CVE 分析）、文档智鉴（audit-report）、Markdown Vault 与 Jira。",
+      keywords: [
+        "AtlasClaw Provider",
+        "Provider 扩展平台",
+        "SmartCMP Provider",
+        "Ops Advisory",
+        "操作系统 软件 EOL EOS ELS CVE",
+        "文档智鉴 audit-report",
+        "本地离线文档脱敏",
+        "Markdown Vault Provider",
+        "Jira Provider",
+        "企业 AI Webhook 集成"
+      ],
       hero: {
-        eyebrow: "集成",
-        title: "这是一套面向企业系统的集成架构，而不是零散的工具连接。",
+        eyebrow: "集成与扩展",
+        title: "一套 Provider 扩展平台，同时支撑企业系统集成与行业 AI 应用。",
         description:
-          "AtlasClaw 把集成建模为 Provider 合同，让 IM、Web、嵌入式应用与 Webhook AI 集成都能访问同一个多用户 AI Agent 层。配置的 Provider 还可以把企业系统页面映射为实时业务对象与受控操作。"
+          "AtlasClaw 将集成与行业应用统一建模为版本化 Provider——在同一多用户受控底座上组合 Schema、鉴权、Skills、页面 Context、HTTP API、沙箱 UI 工作台、跨节点缓存与核心托管存储。"
       },
       architecture: {
-        eyebrow: "为什么是这种架构",
-        title: "企业 AI 的成败，往往就在集成层。",
+        eyebrow: "Provider 扩展平台能力",
+        title: "把通用平台积木沉淀到 Core，让每个 Provider 专注自身业务。",
         description:
-          "AtlasClaw 的 Provider 集成模型强调边界显式化。Provider 承担系统合同，Skills 作为可执行且收敛的动作边界，Core 保持统一编排模型。",
+          "无论对接存量云管平台，还是交付高保密文档审查工作台，Provider 都可直接复用 Core 提供的版本化托管契约。",
         items: [
           {
-            title: "Provider 合同，而不是松散工具包装",
+            title: "UI 扩展与同源沙箱 iframe",
             description:
-              "每个 Provider 集成自己承接配置 schema、鉴权模型、可复用领域规则、薄 adapters 与参考资料，而不是把这些逻辑泄漏到核心里。"
+              "通过 extensions.ui 声明左侧导航工作台（/ext/{provider_type}/{nav_id}），自动获得同源 Cookie 鉴权、安全静态资源托管与标准通信桥。"
           },
           {
-            title: "Skills 变成受控的系统动作",
+            title: "托管 HTTP 运行时与 Agent Host",
             description:
-              "Skills 是用户意图与目标系统动作之间的受控执行边界。"
+              "通过 runtime-api.json 暴露 JSON / 二进制路由（支持最高 256 MiB 请求体）与 required_operation 校验，并可通过 ProviderAgentHost 在隐藏 provider-* 会话中固定执行 Skill。"
           },
           {
-            title: "一个 Agent 层，对接多种访问方式",
+            title: "核心托管模型桥接",
             description:
-              "IM、Web、嵌入式模块与 Webhook 调用都可以进入同一个 AtlasClaw 执行模型。"
+              "通过 run_text、多图 run_visual 与支持无联网降级的 run_grounded_text 调用受 Provider 管理路由约束的模型，自动计入真实用量且绝不暴露模型 API Key。"
           },
           {
-            title: "让现有系统获得 AI，而不是重建系统",
+            title: "跨节点共享缓存与托管关系库",
             description:
-              "传统产品可以把 AtlasClaw 当作 Webhook AI 集成层调用，而不必从头实现自己的一整套 Agent 栈。"
+              "借助 host.cache 分布式租约在 HA 集群共享公开查询（迁移 016）；借助声明式 dbschema.json 与 host.db ACL 完成安全关系存储，无需自建数据库引擎。"
           },
           {
-            title: "由 Provider 定义页面 Context",
+            title: "角色级细粒度授权与灵活激活",
             description:
-              "通过确定性路由，把企业系统页面映射到当前业务对象、可用操作，以及真正理解该对象的 Provider 能力。"
+              "在角色管理中自动渲染本地化的 operation_permissions 与 role_resource_scope 资源范围控制，同时支持免配置 extension_only 与显式启用 requires_config_entry 两种激活方式。"
           }
         ]
       },
@@ -3191,94 +3346,97 @@ ATLASCLAW_RUN_AGENT_HEARTBEAT=false`,
         eyebrow: "执行路径",
         title: "从访问入口到受控系统动作。",
         description:
-          "这套集成模型可读，是因为每一跳的职责边界都清晰。",
+          "这套集成模型清晰可读，每一跳都拥有明确的职责与安全边界。",
         items: [
-          "用户或系统通过 IM、Web UI、嵌入面板或 Webhook 入口访问 AtlasClaw；企业系统还可为悬浮助手发送规范化的页面变化。",
-          "Agent Engine 选择 provider-qualified skills，并生成执行计划。",
-          "Provider 用正确的鉴权方式、数据边界与系统语义把意图翻译成目标系统操作。",
-          "企业系统继续作为权限、流程状态与审计的真实来源。"
+          "用户或外部系统经 Web UI、Provider 扩展页面、内嵌面板、原生飞书/企微/钉钉机器人、个人访问令牌 API 或 Robot Webhook 进入 AtlasClaw。",
+          "Core 执行身份认证、RBAC 校验、Provider 全局启停检查与三层模型路由。",
+          "Provider 在限定权限下执行 Skills、HTTP 处理函数、共享缓存查询或核心托管数据库事务。",
+          "下游企业系统与 Core 合规审计台账共同作为权威真实来源。"
         ]
       },
       domains: {
-        eyebrow: "企业系统域",
-        title: "一套 Provider 模型，贯穿整个企业技术栈。",
+        eyebrow: "参考 Provider 与行业域",
+        title: "覆盖云管运维、版本安全顾问、文档合规审查与知识检索的参考实现。",
         description:
-          "同一套 Provider 集成架构可以落到运维系统、业务系统、研发系统、SmartCMP 和 Jira 中。",
+          "均构建于同一套 Provider 扩展平台之上，覆盖外部系统对接、免配置顾问服务与显式启用的行业审查工作台。",
         items: [
           {
-            eyebrow: "当前参考",
+            eyebrow: "参考实现",
             name: "SmartCMP",
             description:
-              "版本化 SmartCMP Provider 参考实现，覆盖 typed domain operations、页面感知的请求与审批、受控资源生命周期、Security 工作流和只读编辑辅助。",
+              "版本化云管运维 Provider，涵盖融合依赖监控指标与 ES 执行任务日志的单告警深度分析、组件模型驱动资源健康评估、OS/软件 Context 透出、服务目录策略预审、多资源需求拆解、应用直查、FinOps 成本优化、安全合规与只读编辑辅助。",
             href: repoLinks.smartCmp
           },
           {
-            eyebrow: "当前示例",
+            eyebrow: "免配置扩展 · 零实例表单",
+            name: "Ops Advisory（EOL / EOS / CVE）",
+            description:
+              "零实例配置扩展型 Provider，分析操作系统与软件支持周期（eos_date、eol_date 及 RHEL EUS/ELS、Ubuntu Pro/ESM、Windows ESU、Spring Commercial 等扩展计划）与 High/Critical CVE 公告，支持对话与跨节点缓存 HTTP API，并支持原生联网搜索与无联网自动降级。",
+            href: repoLinks.opsAdvisory
+          },
+          {
+            eyebrow: "显式启用扩展 · 文档智鉴",
+            name: "文档智鉴（audit-report / 文件审核）",
+            description:
+              "显式启用（requires_config_entry）的文档审查工作台（/ext/audit-report/file-audit），支持 .pdf/.docx/.doc/.wps 主报告及表格/文本参考资料，提供本地 CPU 规则与离线 PP-OCRv4 敏感文字脱敏、人工确认门禁、角色授权规则快照、基于脱敏 PDF 的多模态审核、证据截图、可编辑 Word 报告与系统合规审计中心。",
+            href: repoLinks.auditReport
+          },
+          {
+            eyebrow: "知识检索",
+            name: "Markdown Vault",
+            description:
+              "运行时 Markdown 知识库检索，支持有界排序、持久化并规范暴露 knowledge_no 与有效 source_url 来源，以及多实例隔离。",
+            href: repoLinks.markdownVault
+          },
+          {
+            eyebrow: "工作示例",
             name: "Jira",
             description:
-              "一个 Jira Provider 示例，展示 Issue 操作、provider-qualified skills 和企业 Agent 接线模式。",
+              "Jira Provider 示例，展示工单操作、provider-qualified skills 与企业级 Agent 集成接线模式。",
             href: repoLinks.jira
           },
           {
-            eyebrow: "IT 运维",
-            name: "ITSM 系统",
+            eyebrow: "可扩展企业技术栈",
+            name: "ITSM、可观测、OA/CRM 与 GitHub",
             description:
-              "服务请求、工单和运维流程可以通过受控 Provider 执行，而不是临时拼接的工具调用。"
-          },
-          {
-            eyebrow: "可观测",
-            name: "监控与告警系统",
-            description:
-              "告警、事件与运行诊断可以被映射成显式的 Skills。"
-          },
-          {
-            eyebrow: "业务运营",
-            name: "OA、CRM、HR 与财务系统",
-            description:
-              "业务流程可以获得 AI 协调能力，同时保持系统侧权限与审批边界。"
-          },
-          {
-            eyebrow: "研发系统",
-            name: "GitHub 与工程工具",
-            description:
-              "研发流程可以作为 Provider 域接入，而不是外挂式的个人 Agent 工具。"
+              "用同一套 Provider 契约接入工单、监控告警、OA/CRM 与研发协作系统，支持交互式对话、页面内嵌及个人令牌/Robot Webhook 触发。"
           }
         ]
       },
       providerModel: {
         title: "Provider 模型",
         description:
-          "Provider 是自包含集成包：metadata 与配置 schema、鉴权约定、可复用领域代码、薄 Skill adapters、可选页面 Context 与参考资料。Core 从 `providers_root` 加载它们，并以 provider-qualified Skills 暴露给运行时。",
+          "Provider 是自包含集成包，可组合 PROVIDER.md、provider.schema.json、可选 runtime-api.json、dbschema.json、ui/、api/、可复用领域代码、薄 Skill adapters 与可选 assistant_context。Core 从 providers_root 发现并统一强制安全边界。",
         points: [
-          "Provider 让平台特定的鉴权和流程逻辑不污染核心。",
-          "可复用 API 与业务操作位于可导入 Provider 包中，Skills 保持对用户可读、对运行时显式且足够薄。",
-          "显式 callable entrypoint 接收限定范围的运行 Context，不在协议 Adapter 中重复领域规则。",
-          "Webhook 和多通道访问都能落到同一个 provider-qualified 执行层。"
+          "Provider 将平台专属鉴权、字段与业务流程严格留在 Core 之外。",
+          "对话 Skill（provider_context）与 HTTP API 复用同一套领域服务、共享缓存与操作权限。",
+          "显式 file.py:callable 入口与声明式清单避免重复开发底座代码。",
+          "个人访问令牌 Webhook（Authorization: Bearer）与 Robot Profile Webhook（X-AtlasClaw-SK）共用同一套 provider-qualified 技能。"
         ]
       },
       valuePanel: {
         title: "企业真正得到什么",
         description:
-          "它不只是帮你接 API，而是在现有系统之上建立统一、受控的 AI 执行层。",
+          "一次构建公共治理底座，避免每个 AI 项目都从零重写鉴权、RBAC、模型网关与审计。",
         points: [
-          "一个多用户 Agent 层，而不是重复的个人集成。",
-          "一种把 AI 能力接进现有企业产品的复用方式。",
-          "更清晰的权限控制、审计路径与系统归属边界。"
+          "一套多用户运行时同时服务内嵌助手、IM 机器人、开放 API 与扩展工作台。",
+          "统一的模型路由策略、清晰的 Key × 模型 Token 账单与加密凭据治理。",
+          "Core 平台团队与业务 Provider 团队职责解耦、演进互不干扰。"
         ]
       },
       cta: {
-        title: "创建你自己的 Provider",
+        title: "基于 Provider 扩展平台构建你的集成",
         description:
-          "从 SmartCMP 与 Jira 示例开始，按 Provider metadata、配置 schema、可复用领域操作与薄 Skill adapters 实现你的目标系统。欢迎把新的系统集成代码提交到 atlasclaw-providers 仓库。",
+          "参考 SmartCMP、Ops Advisory、文档智鉴与 Jira 蓝本，用声明式清单和薄 Skill 适配器封装你的业务系统。",
         href: "/zh/docs/providers/",
-        secondaryHref: repoLinks.providers,
-        secondaryLabel: "前往 GitHub 提交集成"
+        secondaryHref: repoLinks.providerExtensionsZh,
+        secondaryLabel: "阅读 Provider 扩展平台文档"
       }
     },
     embedded: {
       title: "用内嵌 AI Agent 推动现有系统智能化升级 | AtlasClaw",
       description:
-        "将 AtlasClaw 作为企业 AI 助手嵌入现有系统，无需重构应用，即可获得上下文感知、智能分析和 AI Agent 执行能力。",
+        "将 AtlasClaw 作为企业 AI 助手嵌入现有系统，通过独立菜单、上下文感知悬浮助手与配置内嵌界面（surface=config）提供 host-cookie 会话隔离与零重构升级。",
       keywords: [
         "AI 助手",
         "企业 AI 助手",
@@ -3286,8 +3444,8 @@ ATLASCLAW_RUN_AGENT_HEARTBEAT=false`,
         "业务系统 AI 助手",
         "企业 AI Agent",
         "上下文感知 AI 助手",
-        "现有系统 AI 化",
-        "AtlasClaw"
+        "host-cookie 会话隔离",
+        "AtlasClaw 内嵌模式"
       ],
       socialImage: {
         path: "/og/embedded-mode.png",
@@ -3297,40 +3455,40 @@ ATLASCLAW_RUN_AGENT_HEARTBEAT=false`,
         eyebrow: "内嵌模式",
         title: "用内嵌 AI Agent 推动现有系统智能化升级。",
         description:
-          "无需彻底改造现有系统，即可将 AtlasClaw 作为企业 AI 助手轻量嵌入，在当前页面提供上下文感知协助、跨系统分析与受控 Agent 操作。",
+          "无需彻底改造现有系统，即可将 AtlasClaw 作为企业 AI 助手轻量嵌入，提供上下文感知协助、严格隔离的 host-cookie 会话、跨系统分析与受控 Agent 操作。",
         primaryLabel: "查看架构",
         secondaryLabel: "了解访问方式",
         guideLabel: "阅读集成指南",
-        status: "v1.0.0 增强"
+        status: "支持 host-cookie 会话隔离与 config 内嵌界面"
       },
       surfaces: {
-        eyebrow: "两种访问方式",
-        title: "同一个 AtlasClaw Agent，通过两种入口访问。",
+        eyebrow: "内嵌界面形态",
+        title: "同一个 AtlasClaw Agent，覆盖菜单、悬浮与配置三种内嵌入口。",
         description:
-          "独立菜单访问和悬浮界面，都是进入同一个 AtlasClaw Agent 的方式。企业系统可以选择其中一个，也可以同时使用，不需要重复建设 AtlasClaw 集成。",
+          "独立菜单访问、上下文感知悬浮助手与内嵌配置界面（surface=config）均在严格隔离的 host-cookie 认证下访问同一套受控运行时。",
         items: [
           {
             number: "01",
-            title: "独立菜单访问",
-            subtitle: "以完整页面访问同一个 AtlasClaw Agent",
+            title: "独立菜单与配置内嵌界面",
+            subtitle: "完整工作区（surface=menu）与宿主内嵌配置（surface=config）",
             description:
-              "在企业系统导航中增加独立菜单入口，以完整对话工作区打开 AtlasClaw。它只是访问同一个 AtlasClaw Agent 的另一个入口，不是另一套 AtlasClaw 实现。",
+              "既可在宿主导航栏以完整工作区打开 AtlasClaw，也可用 surface=config（配合可选 auto_height=1 与 ?lang= 语言覆盖）嵌入配置视图。",
             points: [
-              "完整对话与工作区体验",
+              "完整对话、图片与文档附件体验",
               "不需要页面 Context 桥接",
-              "适合跨系统任务"
+              "与独立本地 JWT 登录会话严格隔离"
             ]
           },
           {
             number: "02",
             title: "悬浮助手",
-            subtitle: "跟随当前页面的即时协作",
+            subtitle: "跟随当前页面的即时协作（surface=floating）",
             description:
               "在当前系统页面上打开紧凑助手。轻量消息桥发送规范化页面变化，让 AtlasClaw 动态刷新 Context，同时不暴露内部会话或业务数据对象。",
             points: [
               "紧凑启动器与悬浮层生命周期",
-              "动态页面 Context 与对象操作",
-              "适合原地分析和操作"
+              "动态页面 Context、OS 属性透出与对象操作",
+              "适合原地分析和受控操作"
             ]
           }
         ]
@@ -3349,11 +3507,11 @@ ATLASCLAW_RUN_AGENT_HEARTBEAT=false`,
           },
           {
             label: "理解现有系统",
-            value: "页面路由、业务对象、Domain Skills 与对象操作"
+            value: "页面路由、业务对象、OS/软件属性、Domain Skills 与对象操作"
           },
           {
             label: "复用现有能力",
-            value: "现有 API、Cookie 身份、RBAC、流程与审计"
+            value: "现有 API、隔离的 host-cookie 身份、RBAC、流程与审计"
           }
         ]
       },
@@ -3361,27 +3519,27 @@ ATLASCLAW_RUN_AGENT_HEARTBEAT=false`,
         eyebrow: "SmartCMP 参考实现",
         title: "AtlasClaw 理解当前页面、对应的业务对象与可用操作。",
         description:
-          "SmartCMP 保持现有架构。它的 AtlasClaw Provider 匹配受支持的页面路由，通过现有 API 解析当前对象，并让悬浮 Context 与普通 Chat 复用同一套 Domain Skill 操作构建器。以下是 v1.0.0 更广泛覆盖范围中的代表性示例。",
+          "SmartCMP 保持现有架构。它的 AtlasClaw Provider 匹配受支持的页面路由，通过现有 API 解析当前对象、透出 OS/软件属性用于跨 Provider 生命周期核查，并让悬浮 Context 与普通 Chat 复用同一套 Domain Skill 操作构建器。",
         referenceLabel: "阅读编辑辅助合同",
         referenceHref: repoLinks.editorAssistanceZh,
         primaryCaption:
-          "VM 详情路由匹配为 virtual_machine 与 smartcmp:resource。resource Domain Skill 提供打开、综合分析与操作，无需 SmartCMP 发送资源 DTO。",
+          "VM 详情路由匹配为 virtual_machine 与 smartcmp:resource。resource Domain Skill 提供打开、综合分析与操作，同时透出 OS 属性联动 Ops Advisory——无需 SmartCMP 发送资源 DTO。",
         secondaryCaption:
-          "告警详情路由匹配为 alarm_alert 与 smartcmp:alarm。alarm Domain Skill 提供分析，以及符合当前状态的静音、解决或重新打开操作。",
+          "告警详情路由匹配为 alarm_alert 与 smartcmp:alarm。alarm Domain Skill 提供融合依赖监控与 ES 任务日志的深度分析，以及符合当前状态的静音、解决或重新打开操作（仅已静音告警可重新打开，已解决告警禁止重新打开）。",
         routes: [
           {
             label: "虚拟机",
             path: "/main/virtual-machines/{resource_id}/details",
             object: "virtual_machine",
             skill: "smartcmp:resource",
-            actions: "打开 · 综合分析 · 操作"
+            actions: "打开 · 综合分析 · 操作 · OS Context"
           },
           {
             label: "告警",
             path: "/main/alarm-activity-management/alarm-triggered/edit/{alert_id}",
             object: "alarm_alert",
             skill: "smartcmp:alarm",
-            actions: "分析 · 静音 · 解决 · 重新打开"
+            actions: "分析 · 静音 · 解决（已静音可重新打开）"
           },
           {
             label: "服务申请",
@@ -3450,18 +3608,18 @@ ATLASCLAW_RUN_AGENT_HEARTBEAT=false`,
         description:
           "企业系统只需增加访问入口与页面生命周期事件；AtlasClaw 及其配置的 Provider 提供智能能力，现有架构保持不变。",
         common: {
-          title: "两个界面都需要",
+          title: "所有内嵌界面共同要求",
           points: [
             "在企业系统已登录的浏览器会话中嵌入 AtlasClaw。",
-            "共享企业系统 Cookie，使 Provider 调用使用同一用户身份与上游权限。",
+            "共享企业系统 Cookie；内嵌请求会忽略浏览器中独立登录的本地 JWT Cookie，并按 <tenant>:<subject> 隔离非默认租户用户名。",
             "跨窗口消息不传递 AtlasClaw session key、Provider 配置或业务 DTO。"
           ]
         },
         menu: {
-          title: "独立菜单访问",
+          title: "独立菜单与配置界面",
           points: [
-            "在企业系统导航中添加独立 AtlasClaw 入口。",
-            "通过该菜单路由加载完整 AtlasClaw 界面。",
+            "打开 /atlasclaw/?embedded=1&surface=menu 进入完整对话，或 surface=config&auto_height=1 嵌入配置视图。",
+            "宿主可通过 ?lang= 显式覆盖界面语言。",
             "不需要页面事件协议。"
           ]
         },
@@ -3475,14 +3633,14 @@ ATLASCLAW_RUN_AGENT_HEARTBEAT=false`,
         }
       },
       identity: {
-        eyebrow: "身份与连续性",
-        title: "AtlasClaw 以同一个已登录用户的身份工作。",
+        eyebrow: "身份与会话隔离",
+        title: "AtlasClaw 严格以宿主系统的已登录用户身份工作。",
         description:
-          "Embedded 认证基于 Cookie，因此 Provider 访问共享企业系统的浏览器会话，并继续服从已登录用户的真实权限。菜单与悬浮界面还可以共享当前 AtlasClaw Chat 会话；内嵌页面永远不会拿到内部 session key。",
+          "内嵌认证严格依赖企业系统的 host_cookie——忽略同一浏览器中可能存在的独立本地管理员 JWT Cookie，并在内嵌鉴权失败时直接返回内联 403（no-store）而不再 302 跳转登录页。菜单与悬浮界面可共享当前 Chat 会话，且永不向宿主页面暴露内部 session key。",
         signals: [
-          "企业系统 Cookie 身份",
-          "Provider 侧用户权限",
-          "共享当前 Chat 会话",
+          "host-cookie 会话隔离",
+          "多租户用户名隔离",
+          "鉴权失败返回内联 403",
           "宿主消息不包含 session key"
         ]
       },
@@ -3501,22 +3659,22 @@ ATLASCLAW_RUN_AGENT_HEARTBEAT=false`,
           {
             question: "什么是嵌入式 AI 助手？",
             answer:
-              "嵌入式 AI 助手直接运行在用户日常使用的企业应用中。AtlasClaw 同时支持独立菜单和悬浮助手，让用户无需切换到另一个 AI 产品，就能提问、理解当前页面并执行受控操作。"
+              "嵌入式 AI 助手直接运行在用户日常使用的企业应用中。AtlasClaw 同时支持独立菜单（surface=menu）、上下文感知悬浮助手（surface=floating）和配置内嵌界面（surface=config），让用户无需切换产品即可理解当前页面并执行受控操作。"
           },
           {
             question: "不重构现有应用，也能加入 AI 助手吗？",
             answer:
-              "可以。现有系统继续使用原来的后端、API、业务流程与审计模型。轻量集成只增加 AtlasClaw 访问入口；悬浮助手再发送规范化页面变化，用于动态 Context 匹配。"
+              "可以。现有系统继续使用原来的后端、API、业务流程与审计模型。轻量集成只增加 AtlasClaw iframe 入口；悬浮助手再发送规范化页面变化，用于动态 Context 匹配。"
           },
           {
             question: "上下文感知 AI 助手如何理解当前页面？",
             answer:
-              "企业系统发送规范化路由变化，配置的 Provider 将路由匹配为业务对象，通过现有 API 获取最新数据，并向 AtlasClaw 提供相关 Domain Skill 与对象操作。"
+              "企业系统发送规范化路由变化，配置的 HostApp Provider 将路由匹配为业务对象，通过现有 API 获取最新数据，并向 AtlasClaw 暴露所属 Domain Skill、安全属性与状态合法的对象操作。"
           },
           {
-            question: "内嵌 AI Agent 是否沿用现有用户权限？",
+            question: "内嵌 AI Agent 如何隔离 host-cookie 与独立登录会话？",
             answer:
-              "是。基于 Cookie 的认证共享已登录浏览器会话，Provider 调用继续服从用户原有权限、流程、确认与审计控制；AtlasClaw 内部 session key 不会暴露给内嵌页面。"
+              "内嵌请求严格按企业系统 host_cookie 认证，忽略浏览器中独立登录产生的本地 JWT Cookie，按 <tenant>:<subject> 隔离非默认租户用户名，且永不向宿主页面暴露 AtlasClaw 内部 session key。"
           }
         ]
       },
@@ -3529,231 +3687,279 @@ ATLASCLAW_RUN_AGENT_HEARTBEAT=false`,
       }
     },
     docs: {
-      title: "AtlasClaw 文档 | 企业级 AI Agent 框架",
+      title: "AtlasClaw 文档 | 企业级 AI Agent 框架与 Provider 扩展指南",
       description:
-        "AtlasClaw 文档入口，涵盖企业级开源 AI Agent 框架、Provider 集成、Skill 执行、Webhook AI 集成、快速开始与部署。",
+        "AtlasClaw 文档导航，涵盖零 Token 快速开始、Provider 扩展平台、SmartCMP、Ops Advisory、文档智鉴、安全部署与高可用运行。",
+      keywords: [
+        "AtlasClaw 文档",
+        "AtlasClaw 快速开始",
+        "AtlasClaw Provider 扩展平台",
+        "AtlasClaw 部署指南"
+      ],
       hero: {
         eyebrow: "文档",
-        title: "从官网快速进入 AtlasClaw 的代码、模型与设计文档。",
+        title: "从官网快速进入 AtlasClaw 的代码、扩展平台与部署手册。",
         description:
-          "官网提供清晰路径，仓库保留完整实现细节。"
+          "官网提供清晰脉络，完整双语文档与仓库保留详尽运维与开发参考。"
       },
       items: [
         {
           title: "快速开始",
-          description: "了解 AtlasClaw 是什么、仓库如何分工，以及本地跑起来的最短路径。",
+          description: "零 Token 启动、必填运行密钥、四仓职责划分与 Web UI 实时配置模型。",
           href: "/zh/docs/getting-started/"
         },
         {
-          title: "Providers",
-          description: "理解版本化 Provider metadata、可复用领域代码、薄 Skills、可选 Context 与 provider-qualified naming。",
+          title: "Providers 与扩展平台",
+          description: "理解 Schema、Skills、UI 扩展、HTTP API、共享缓存与核心托管关系存储。",
           href: "/zh/docs/providers/"
         },
         {
-          title: "部署",
-          description: "理解嵌入式、独立式与最小 HA 运行模式的差异，以及各自的配置锚点。",
+          title: "部署与安全",
+          description: "嵌入式、独立式与共享 MySQL HA 部署、强制安全密钥与 Provider 数据库迁移。",
           href: "/zh/docs/deployment/"
         },
         {
           title: "完整文档",
-          description: "打开版本化的安装、管理、用户、Core、Provider 与参考文档。",
+          description: "打开中英文 Docusaurus 手册，查阅安装、管理员、Provider 管理、用户、Core 与 Provider 指南。",
           href: repoLinks.docs
         }
       ],
       repoCards: [
         {
           title: "atlasclaw",
-          description: "核心运行时、API 层、Agent Engine、会话、工具与设计文档。",
+          description: "核心运行时、API 层、Agent Engine、Provider 扩展宿主、会话、工具与快速开始指南。",
           href: repoLinks.core
         },
         {
           title: "atlasclaw-providers",
-          description: "可复用 Provider 包与参考实现仓库。",
+          description: "可复用 Provider 包，含 SmartCMP、Ops Advisory、文档智鉴（audit-report）、Markdown Vault 与 Jira。",
           href: repoLinks.providers
         },
         {
           title: "atlasclaw-doc",
-          description: "安装、运维、Core 与 Provider 集成的版本化 Docusaurus 文档。",
+          description: "安装、运维、Core、Provider 扩展平台与具体 Provider 的中英文 Docusaurus 文档。",
           href: repoLinks.docs
         },
         {
           title: "atlasclaw-web",
-          description: "这个官网与 GitHub Pages 发布目标仓库。",
+          description: "atlasclaw.ai 静态 Astro 官网与发布目标仓库。",
           href: repoLinks.website
         }
       ]
     },
     gettingStarted: {
-      title: "AtlasClaw 快速开始 | 企业级 AI Agent 框架",
+      title: "AtlasClaw 快速开始 | 零 Token 启动与动态模型配置",
       description:
-        "快速开始使用 AtlasClaw 企业级开源 AI Agent 框架，并理解仓库结构、Provider 集成和最小启动流程。",
+        "从零启动 AtlasClaw：准备必填 JWT 与加密密钥、零预置 LLM Token 启动 Core、在 Web UI 添加首个模型并实时测试连接。",
+      keywords: [
+        "AtlasClaw 快速开始",
+        "零 Token 启动 AI Agent",
+        "AtlasClaw 安装部署",
+        "企业 AI Agent 快速上手"
+      ],
       intro:
-        "AtlasClaw 提供了一种务实方式，帮助团队在既有企业系统之上搭建统一的多用户 AI Agent 交互与执行层。",
+        "AtlasClaw 支持零 Token 启动：准备必填运行密钥后即可先启动服务，登录 Web UI 在模型管理（/models）选择预设、点击测试连接并保存，无需重启即刻对话。",
       repos: [
         {
           name: "atlasclaw",
-          description: "核心运行时：API 层、Agent Engine、Session/Memory、内置工具与主文档。",
+          description: "核心运行时：API 层、Agent Engine、Provider 扩展宿主、Provider 管理、会话与快速开始指南。",
           href: repoLinks.core
         },
         {
           name: "atlasclaw-providers",
-          description: "Provider 包、起步模式与 Jira、SmartCMP 等参考实现。",
+          description: "Provider 包与参考实现，含 SmartCMP、Ops Advisory、文档智鉴（audit-report）、Markdown Vault 与 Jira。",
           href: repoLinks.providers
         },
         {
           name: "atlasclaw-doc",
-          description: "版本化安装、管理、用户、Core、Provider 集成与参考文档。",
+          description: "中英文安装、管理、用户、Core、Provider 扩展平台与参考文档。",
           href: repoLinks.docs
         },
         {
           name: "atlasclaw-web",
-          description: "atlasclaw.ai 的静态官网仓库。",
+          description: "atlasclaw.ai 的静态 Astro 官网仓库。",
           href: repoLinks.website
         }
       ],
       steps: [
-        "在 `atlasclaw` 仓库中创建 Python 虚拟环境。",
-        "从 `requirements.txt` 安装核心依赖。",
-        "把 `providers_root` 指向外部 providers 仓库。",
-        "在 `atlasclaw.json` 中配置 LLM provider。",
-        "启动 FastAPI 服务并打开 Web UI。"
+        "在 atlasclaw 仓库创建 Python 虚拟环境并安装 requirements.txt（或在 Linux 直接运行官方 Docker 一键安装脚本）。",
+        "生成并导出必填运行密钥：ATLASCLAW_JWT_SECRET 与 ATLASCLAW_ENCRYPTION_KEY（无内置默认值）。",
+        "配置 providers_root 指向 atlasclaw-providers/providers，并将 model.tokens 设为 [] 开启零 Token 启动。",
+        "启动 FastAPI，确认 GET /api/health 返回健康并登录 Web UI。",
+        "进入 /models 选择厂商预设（OpenCode、OpenRouter、DeepSeek、OpenAI、Anthropic、Gemini、Qwen、Ollama、vLLM 或 Custom），点击「测试连接」并保存，无需重启即可对话。"
       ],
       commands: [
-        "python3 -m venv .venv",
-        "source .venv/bin/activate",
+        "python3 -m venv .venv && source .venv/bin/activate",
         "pip install -r requirements.txt",
-        "uvicorn app.atlasclaw.main:app --reload --host 0.0.0.0 --port 8000"
+        "export ATLASCLAW_JWT_SECRET=\"$(openssl rand -hex 32)\"",
+        "export ATLASCLAW_ENCRYPTION_KEY=\"$(openssl rand -base64 32 | tr -d '\\n')\"",
+        "ATLASCLAW_CONFIG=./atlasclaw.json uvicorn app.atlasclaw.main:app --host 0.0.0.0 --port 8000"
       ],
       configSnippet: `{
   "providers_root": "../atlasclaw-providers/providers",
   "model": {
-    "primary": "kimi/kimi-k2.5",
-    "temperature": 0.7,
-    "providers": {
-      "kimi": {
-        "base_url": "\${ANTHROPIC_BASE_URL}",
-        "api_key": "\${ANTHROPIC_API_KEY}",
-        "api_type": "anthropic"
-      }
+    "tokens": []
+  },
+  "auth": {
+    "enabled": true,
+    "provider": "local",
+    "jwt": {
+      "secret_key": "\${ATLASCLAW_JWT_SECRET}"
     }
   }
 }`,
       references: [
+        { label: "从零到对话快速开始指南", href: repoLinks.quickstartZh },
         { label: "核心仓库 README", href: repoLinks.architecture },
         { label: "Providers 仓库 README", href: repoLinks.providerGuide },
         { label: "完整文档", href: repoLinks.docs }
       ]
     },
     providers: {
-      title: "AtlasClaw Providers | Skill 执行与企业 AI 集成",
+      title: "AtlasClaw Provider 扩展平台 | UI、HTTP、缓存与核心托管存储",
       description:
-        "AtlasClaw Provider 结构、Skill 模型、provider-qualified naming、Webhook AI 集成、SmartCMP、Jira 与企业 AI 集成参考示例。",
+        "了解 AtlasClaw Provider 如何封装 Schema、Skills、UI 扩展、HTTP API、跨节点共享缓存、核心托管关系存储与角色级操作权限。",
+      keywords: [
+        "AtlasClaw Provider 扩展平台",
+        "provider.schema.json",
+        "runtime-api.json",
+        "dbschema.json",
+        "Ops Advisory",
+        "文档智鉴",
+        "SmartCMP Provider"
+      ],
       intro:
-        "Provider 是 AtlasClaw 的集成边界。每个 Provider 都封装目标系统 metadata、配置与鉴权合同、可复用领域操作、薄 Skills、可选页面 Context，以及让企业 AI 集成保持可理解的参考资料。",
+        "Provider 是 AtlasClaw 的模块化集成与应用边界。除对话 Skill 与页面 Context 外，Provider 扩展平台还支持任何包声明沙箱 UI 工作台、托管 HTTP API、固定 Skill 的 Agent Host、核心路由模型桥接、跨节点共享缓存与 Core 托管关系表。",
       structure: `providers/<provider-name>/
 ├── PROVIDER.md
-├── provider.schema.json
+├── provider.schema.json        # 目录、鉴权、extensions.ui/cache、操作权限
+├── runtime-api.json            # 可选 HTTP 路由清单（JSON / 二进制）
+├── dbschema.json               # 可选 Core 托管关系表与 ACL 清单
 ├── README.md
 ├── pyproject.toml              # 可选可导入包
-├── assets/                     # 可选静态资源
+├── assets/                     # 可选图标与静态资源
+├── ui/                         # 可选左侧导航沙箱 UI 扩展
+├── api/                        # 可选异步 HTTP 处理函数
+├── db/                         # 可选 SQLAlchemy TABLES 表定义
 ├── src/<provider_package>/     # 可选可复用领域代码
-├── assistant_context/          # 可选页面 Context
+├── assistant_context/          # 可选页面 Context 路由与解析器
 └── skills/
-    ├── <skill-a>/
-    │   ├── SKILL.md
-    │   ├── scripts/
-    │   └── references/
-    └── <skill-b>/`,
+    └── <skill>/
+        ├── SKILL.md
+        ├── scripts/
+        └── references/`,
       points: [
-        "Provider 负责把 AtlasClaw 的身份上下文变成目标系统可接受的鉴权方式。",
-        "可复用鉴权、API、typed models 与业务操作归属于可导入 Provider 包。",
-        "Skill 保持人类可读和薄层结构，并绑定到显式 `file.py:callable` entrypoint。",
-        "可选 `assistant_context` 路由解析当前企业系统页面，不接受宿主发送的业务 DTO。",
-        "Provider Qualified Naming 用于避免跨系统能力冲突。",
-        "Callable 结果可以携带少量与请求 trace 绑定的续跑 metadata，公开证据继续对 Agent 和用户可见。"
+        "免配置扩展包（extension_only: true，如 Ops Advisory）自动启用内置 default 实例；显式 Opt-in 包（requires_config_entry: true，如文档智鉴）仅在 atlasclaw.json 显式声明配置后加载。",
+        "进程内 Skill 函数（file.py:callable）可声明 provider_context（Host API 1.1），与 HTTP 处理函数复用完全一致的 host.cache、host.db 与模型桥接。",
+        "核心托管桥接（run_text、多图 run_visual、可选联网搜索 run_grounded_text）统一受 Provider 管理模型路由约束，绝不向 Provider 暴露原始模型密钥。",
+        "声明了 runtime.operation_permissions 与 runtime.role_resource_scope 的包会在角色管理中自动渲染本地化权限开关与资源分配面板。",
+        "Provider 命名空间（provider:skill）确保对话、个人令牌 Webhook 与 Robot Profile Webhook 均无名称冲突。"
       ],
       naming: `{
   "providers_root": "../atlasclaw-providers/providers",
+  "service_providers": {
+    "audit-report": {
+      "default": {}
+    }
+  },
   "webhook": {
     "systems": [
       {
+        "system_id": "ci-bot",
+        "sk_env": "ATLASCLAW_WEBHOOK_SK_CI_BOT",
         "allowed_skills": ["jira:jira-issue"]
       }
     ]
   }
 }`,
       examples: [
+        { label: "Provider 扩展平台指南", href: repoLinks.providerExtensionsZh },
         { label: "SmartCMP 参考架构", href: repoLinks.smartCmp },
-        { label: "Jira Provider 示例", href: repoLinks.jira },
+        { label: "Ops Advisory（EOL/EOS/CVE）文档", href: repoLinks.opsAdvisoryDocsZh },
+        { label: "文档智鉴（audit-report）文档", href: repoLinks.auditReportDocsZh },
         { label: "Provider 加载参考", href: repoLinks.providerLoadingZh }
       ]
     },
     deployment: {
-      title: "AtlasClaw 部署 | 多用户企业级 AI Agent",
+      title: "AtlasClaw 部署 | 安全加固、嵌入式与共享 MySQL 高可用",
       description:
-        "AtlasClaw 的部署模式、最小高可用、独立菜单访问、悬浮 AI 助手、Cookie 身份、SSO/RBAC、Channels 与 Provider 运行时接线。",
+        "以嵌入式、独立式或共享 MySQL 高可用模式部署 AtlasClaw，涵盖必填运行密钥、AES-256-GCM 加密、Provider 数据库初始化与长连接 IM 渠道。",
+      keywords: [
+        "AtlasClaw 部署",
+        "AtlasClaw 高可用 MySQL",
+        "ATLASCLAW_ENCRYPTION_KEY",
+        "provider_db_init",
+        "企业级 AI Agent 部署"
+      ],
       intro:
-        "AtlasClaw 支持嵌入式访问和独立式多用户 AI Agent 层。独立式部署既可以运行在单节点，也可以在满足明确的共享状态、路由与 Channel 约束时使用 v1.0.0 最小 HA 运行时。",
+        "AtlasClaw 支持宿主系统嵌入式部署，以及单节点或共享 MySQL 高可用集群的独立多用户部署。生产环境必须配置外部 JWT 与加密密钥，并在节点启动前完成 Core 与 Provider 数据库迁移。",
       modes: [
         {
           title: "嵌入式部署",
           description:
-            "通过独立菜单入口和可选的 Context 感知悬浮助手访问同一个 Agent。两者共享企业系统 Cookie 身份；只有悬浮界面需要严格的页面变化桥接。"
+            "通过 surface=menu、surface=floating 与 surface=config（auto_height=1）暴露同一 Agent；内嵌请求严格隔离 host_cookie 与独立本地 JWT 会话，并按租户隔离用户名。"
         },
         {
           title: "独立式部署",
           description:
-            "适合企业需要在多个系统之上提供统一的 SSO 多用户 AI Agent 入口。单节点同时支持 long-connection 与 webhook Channel 模式。"
+            "适合企业以 SSO 和 RBAC 统一提供跨系统 AI 平台，覆盖 Web 对话、Provider UI 扩展工作台、IM 渠道与 Webhook。"
         },
         {
           title: "高可用运行时",
           description:
-            "多个应用节点使用共享 MySQL 与已初始化的共享 Workspace，每个节点具有稳定 ID，并对每个已认证用户执行粘性路由。"
+            "多节点共享 MySQL（默认开启 pool_pre_ping: true、pool_recycle: 1800）与共享 Workspace，支持跨节点扩展缓存、稳定节点 ID 与粘性路由。"
         }
       ],
       config: `{
   "providers_root": "../atlasclaw-providers/providers",
+  "database": {
+    "type": "mysql",
+    "pool_pre_ping": true,
+    "pool_recycle": 1800
+  },
   "service_providers": {
-    "jira": {
-      "cloud": {
-        "base_url": "https://company.atlassian.net",
-        "token": "\${JIRA_API_TOKEN}"
-      }
-    },
     "smartcmp": {
       "prod": {
-        "base_url": "https://cmp.corp.com/platform-api",
-        "cookie": "\${CMP_COOKIE}"
+        "base_url": "\${CMP_URL}",
+        "auth_type": "user_token"
       }
+    },
+    "audit-report": {
+      "default": {}
     }
   }
 }`,
-      haConfig: `alembic upgrade head
+      haConfig: `# 必填运行密钥（保存在 chmod 600 atlasclaw.env，无内置默认值）
+ATLASCLAW_JWT_SECRET=<openssl-rand-hex-32>
+ATLASCLAW_ENCRYPTION_KEY=<openssl-rand-base64-32>
+
+# 启动 HA 应用节点前执行一次迁移与初始化
+alembic upgrade head
+python scripts/provider_db_init.py --config atlasclaw.json
 
 ATLASCLAW_ENABLE_HA=true
 ATLASCLAW_HA_NODE_ID=<unique-node-id>
 ATLASCLAW_RUN_AGENT_HEARTBEAT=false`,
       haNotes: [
-        "使用共享 MySQL；SQLite 不能作为 HA 数据库。应用节点启动前应初始化共享 Workspace，并且只执行一次 migration。",
-        "为每个实例分配稳定且唯一的 node ID，并配置上游代理，让同一个已认证用户的请求始终进入同一节点。",
-        "启用单例 Agent Heartbeat 任务时，最多只在一个节点设置 `ATLASCLAW_RUN_AGENT_HEARTBEAT=true`。",
-        "每个节点的 Token Health、Heartbeat 状态和工作 runtime 目录保持在该节点本地。",
-        "HA 只接受已注册的 long-connection Channel 模式；Webhook 模式会被拒绝，节点永久故障后也不会自动转移 Channel ownership。"
+        "HA 必须使用共享 MySQL（默认启用 pool_pre_ping 与 pool_recycle）；SQLite 仅用于单节点。启动节点前执行一次 alembic upgrade head 与 scripts/provider_db_init.py。",
+        "所有节点均需配置非空的 ATLASCLAW_JWT_SECRET 与 ATLASCLAW_ENCRYPTION_KEY；从旧默认密钥库升级请运行 python -m app.atlasclaw.db.reencrypt_secrets --check|--apply。",
+        "为每个实例分配稳定且唯一的节点 ID，并在上游代理配置按认证用户的粘性路由。",
+        "启用单例 Agent Heartbeat 时，最多只在一个节点设置 ATLASCLAW_RUN_AGENT_HEARTBEAT=true。",
+        "HA 只接受已注册的长连接 Channel 模式（飞书、企微、钉钉）；Webhook Channel 模式会被拒绝，节点永久故障后不自动迁移 Channel 所有权。"
       ],
       notes: [
-        "使用 `providers_root` 从外部 providers 仓库加载 Provider 文件夹。",
-        "密钥放在环境变量里，不要提交到 JSON 配置。",
-        "Embedded 访问使用企业系统 Cookie 身份。独立菜单访问只需企业系统路由；悬浮界面还需发送规范化 path、nonce 与 generation。",
-        "Context 解析与对象操作保留在 AtlasClaw 和 Providers 内部；企业系统不发送业务 DTO，也不直接调用 Agent 或 Tool API。",
-        "单节点部署可以使用 Webhook 模式执行受限 Skills 的系统到系统 fire-and-forget 调用；HA 会拒绝 Webhook Channel 模式。",
-        "目标平台的鉴权与审计继续保留在 Provider 和下游平台内部。"
+        "支持以 model.tokens: [] 零 Token 启动，并在 /models 在线测试连接与热加载模型。",
+        "将全部密钥保存在 0600 权限的环境文件中；用户级 Provider Token 以 AES-256-GCM 加密存入 user_provider_configs 表。",
+        "Webhook 密钥环境变量会对未展开的 ${...} 占位符、未设置变量或示例值 fail-closed。",
+        "嵌入式访问严格基于 host_cookie，保持 Context 解析与对象操作在 AtlasClaw 与 Provider 内部。",
+        "通过 Provider 管理（/admin/providers）热控 Provider 全局启停与三层模型路由，无需重启节点。"
       ],
       references: [
+        { label: "从零到对话快速开始指南", href: repoLinks.quickstartZh },
+        { label: "升级与密钥迁移指南", href: repoLinks.upgradeGuideZh },
         { label: "内嵌 Agent 概览", href: "/zh/embedded-agent/" },
-        { label: "Embedded 集成参考", href: repoLinks.embeddedDocsZh },
-        { label: "高可用配置", href: repoLinks.haGuideZh },
-        { label: "核心仓库 README", href: repoLinks.architecture },
-        { label: "Provider 加载参考", href: repoLinks.providerLoadingZh }
+        { label: "高可用配置参考", href: repoLinks.haGuideZh },
+        { label: "Provider 扩展平台指南", href: repoLinks.providerExtensionsZh }
       ]
     }
   }

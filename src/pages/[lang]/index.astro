@@ -22,6 +22,7 @@ const content = siteContent[lang];
   title={content.home.title}
   description={content.home.description}
   pathname={`/${lang}/`}
+  keywords={content.home.keywords}
   theme="light"
 >
   <HeroPanel {...content.home.hero} />

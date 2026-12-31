@@ -18,6 +18,7 @@ const content = siteContent[lang];
   title={content.gettingStarted.title}
   description={content.gettingStarted.description}
   pathname={`/${lang}/docs/getting-started/`}
+  keywords={content.gettingStarted.keywords}
   theme="light"
 >
   <section class="shell page-hero page-hero--light">
@@ -29,7 +30,7 @@ const content = siteContent[lang];
   <section class="shell section">
     <SectionHeading
       eyebrow={lang === "zh" ? "仓库布局" : "Repository layout"}
-      title={lang === "zh" ? "AtlasClaw 的三个公开仓库。" : "The three public AtlasClaw repositories."}
+      title={lang === "zh" ? "AtlasClaw 的四个公开仓库。" : "The four public AtlasClaw repositories."}
     />
     <div class="feature-grid feature-grid--compact">
       {content.gettingStarted.repos.map((repo) => (
@@ -66,8 +67,8 @@ const content = siteContent[lang];
       eyebrow="atlasclaw.json"
       title={lang === "zh" ? "关键配置锚点。" : "The key configuration anchor."}
       description={lang === "zh"
-        ? "`providers_root` 把核心仓库和 Provider 仓库连接起来。"
-        : "`providers_root` is what connects the core repo to the external provider repo."}
+        ? "providers_root 把核心仓库和 Provider 仓库连接起来。"
+        : "providers_root is what connects the core repo to the external provider repo."}
     />
     <CodeBlock code={content.gettingStarted.configSnippet} />
   </section>

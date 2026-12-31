@@ -19,7 +19,9 @@ const {
   keywords,
   socialImagePath,
   socialImageAlt,
-  structuredArticles = []
+  dateModified,
+  structuredArticles = [],
+  structuredFaqs = []
 } = Astro.props;
 const content = siteContent[lang];
 const pageTitle = title ?? content.meta.defaultTitle;
@@ -37,7 +39,9 @@ const structuredData = buildStructuredData({
   content,
   keywords: pageKeywords,
   socialImagePath,
-  articles: structuredArticles
+  dateModified,
+  articles: structuredArticles,
+  faqs: structuredFaqs
 });
 ---
 
@@ -48,10 +52,12 @@ const structuredData = buildStructuredData({
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
     <meta name="description" content={pageDescription} />
-    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta name="keywords" content={pageKeywords.join(", ")} />
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
     <meta name="theme-color" content={theme === "light" ? "#fbfaf6" : "#343539"} />
     <link rel="icon" type="image/png" href="/images/brand/atlasclaw-icon.png" />
     <link rel="canonical" href={canonicalUrl} />
+    <link rel="alternate" type="text/plain" title="AtlasClaw LLMs Index" href="https://atlasclaw.ai/llms.txt" />
     {
       alternates.map((alternate) => (
         <link rel="alternate" hreflang={alternate.locale} href={alternate.href} />

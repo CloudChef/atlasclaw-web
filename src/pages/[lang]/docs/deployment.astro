@@ -19,6 +19,7 @@ const content = siteContent[lang];
   title={content.deployment.title}
   description={content.deployment.description}
   pathname={`/${lang}/docs/deployment/`}
+  keywords={content.deployment.keywords}
   theme="light"
 >
   <section class="shell page-hero page-hero--light">
@@ -49,8 +50,8 @@ const content = siteContent[lang];
         eyebrow={lang === "zh" ? "高可用" : "High availability"}
         title={lang === "zh" ? "显式配置共享状态与节点归属。" : "Make shared state and node ownership explicit."}
         description={lang === "zh"
-          ? "v1.0.0 提供最小 HA 运行时；部署前必须满足数据库、Workspace、节点身份和粘性路由条件。"
-          : "v1.0.0 provides a minimal HA runtime whose database, Workspace, node identity, and sticky-routing requirements must be met before startup."}
+          ? "高可用模式使用共享 MySQL、已初始化的共享 Workspace、稳定节点身份和粘性路由，并在启动前完成 Core 与 Provider 数据库迁移。"
+          : "High-availability deployments use shared MySQL, an initialized shared Workspace, stable node identities, sticky routing, and explicit Core and Provider migrations before startup."}
       />
       <CodeBlock code={content.deployment.haConfig} />
     </div>

@@ -28,6 +28,7 @@ const structuredArticles = releases.items.map((release) => ({
   description={releases.description}
   pathname={`/${lang}/releases/`}
   keywords={releases.keywords}
+  dateModified={releases.items[0]?.dateIso}
   structuredArticles={structuredArticles}
   theme="light"
 >

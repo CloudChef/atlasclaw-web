@@ -1,0 +1,52 @@
+# AtlasClaw
+
+> AtlasClaw is an open-source (Apache-2.0) enterprise multi-user AI Agent framework built for governed execution, SSO/RBAC access control, embedded page-aware AI assistance, and pluggable Provider extensions.
+
+AtlasClaw separates a thin, provider-agnostic Core runtime from versioned Provider packages so enterprises can run one governed AI agent platform across web chat, IM channels (Feishu/Lark, WeCom, DingTalk), embedded host applications, and API/webhook automation.
+
+## Core Platform Capabilities
+
+- **Multi-User Isolation & Governance**: Single deployment serving organization users with per-user workspaces, sessions, memory, attachments, SSO/OIDC/DingTalk/host-cookie/local authentication, and RBAC.
+- **Provider Extension Platform (v1 / Host API 1.1)**: Reusable contracts allowing providers to ship left-sidebar sandboxed UI workspaces (`/ext/{provider_type}/{nav_id}`), typed HTTP routes (`/api/providers/{type}/{instance}/{path}` up to 256 MiB and binary responses), pinned Agent Host runs with hidden internal sessions, Core-managed text/vision/grounded-web-search model bridges, cluster-shared database caching (`extension_cache_entries`), Core-managed relational storage (`dbschema.json`), and localized role-scoped operation/resource permissions.
+- **Provider Management & Model Governance**: Zero-token startup with live Web UI model configuration (`/models`), endpoint connectivity verification, built-in presets (OpenCode Go, OpenRouter, DeepSeek, OpenAI, Anthropic, Google Gemini, Qwen, ZhipuAI, Ollama, vLLM), three-tier model routing (Provider instance → Provider Skill / Standalone Skill) in `/admin/providers`, and real per-Key and per-(Key, Model) call/token usage analytics (`/api/model-usage`).
+- **Multimodal Chat & Self-Service Access Tokens**: Image analysis (PNG/JPEG/WebP) and document attachments (PDF, DOCX, TXT, MD, CSV, JSON up to 20 MiB), streaming direct and read-only tool replies, and personal self-service API Access Tokens (`/account/tokens`) supporting extension APIs, direct skill execution, and personal-authority webhook dispatch.
+- **Embedded Mode**: Lightweight host integration via independent menu (`surface=menu`), context-aware floating assistant (`surface=floating`), and embedded config (`surface=config`, `auto_height=1`), using isolated `host_cookie` sessions, multi-tenant username scoping, deterministic HostApp Provider route matching, and generic `object_actions`.
+- **Security & High Availability**: Mandatory external `ATLASCLAW_JWT_SECRET` and `ATLASCLAW_ENCRYPTION_KEY` (no built-in defaults), AES-256-GCM encryption for stored model/provider/channel/user-provider secrets, SSRF protection, shared MySQL HA with `pool_pre_ping`/`pool_recycle`, and sticky-session long-connection IM channel ownership.
+
+## Reference Providers
+
+- **SmartCMP Provider**: Context-aware cloud operations covering service requests, catalog-policy pre-approvals, multi-resource request decomposition, enriched single-alert analysis (dependency metrics + correlated Elasticsearch task logs), component-model resource health, OS/software Context projection, FinOps cost optimization, security compliance, and read-only editor assistance.
+- **Ops Advisory Provider (`ops-advisory`)**: Extension-only (zero instance setup) provider analyzing OS and software support lifecycles (`eos_date`, `eol_date`, extended plans such as RHEL EUS/ELS, Ubuntu Pro/ESM, Windows ESU, Oracle Premier/Extended, Spring Commercial) and High/Critical CVE advisories via Chat or cached batch HTTP API (`POST /api/providers/ops-advisory/default/version-reviews`), with optional native web search and automatic ungrounded fallback.
+- **Document Audit Provider (`audit-report` / AtlasClaw 文档智鉴)**: Opt-in extension provider (`requires_config_entry: true`, UI entry File Audit at `/ext/audit-report/file-audit`) providing a multi-format document review workspace (`.pdf`/`.docx`/`.doc`/`.wps` main reports plus spreadsheets/references), local CPU rule & offline PP-OCRv4 text desensitization with human confirmation gate, role-authorized rule snapshots, multimodal text and visual review on desensitized PDFs, evidence screenshots, editable Word delivery, and a System Audit compliance ledger (`audit.trail.view`).
+- **Markdown Vault & Example Providers**: Runtime Markdown knowledge retrieval with `knowledge_no` and `source_url` provenance, plus Jira and GitHub integration patterns.
+
+## Canonical Website Pages (English)
+
+- [Home](https://atlasclaw.ai/en/): Product overview, enterprise comparison, deployment modes, and core capabilities.
+- [Architecture](https://atlasclaw.ai/en/architecture/): Thin core, Provider Extension Platform, permission inheritance, and governed execution model.
+- [Integrations](https://atlasclaw.ai/en/integrations/): Provider contracts, SmartCMP, Ops Advisory, Document Audit, Markdown Vault, Jira, and webhook integration.
+- [Embedded Mode](https://atlasclaw.ai/en/embedded-agent/): Menu, floating, and config surfaces, dynamic page Context matching, host-cookie isolation, and FAQ.
+- [Docs Overview](https://atlasclaw.ai/en/docs/): Curated guides and repository map.
+- [Getting Started](https://atlasclaw.ai/en/docs/getting-started/): Zero-token startup, required runtime secrets, and local run flow.
+- [Providers Guide](https://atlasclaw.ai/en/docs/providers/): Provider package layout, extension manifests, and qualified naming.
+- [Deployment Guide](https://atlasclaw.ai/en/docs/deployment/): Embedded, standalone, and MySQL HA runtime configuration.
+- [Release Notes](https://atlasclaw.ai/en/releases/): Versioned release history.
+
+## Canonical Website Pages (中文)
+
+- [首页](https://atlasclaw.ai/zh/): 企业级开源多用户 AI Agent 框架总览与核心能力。
+- [架构](https://atlasclaw.ai/zh/architecture/): 轻核心编排、Provider 扩展平台与权限继承设计。
+- [集成](https://atlasclaw.ai/zh/integrations/): Provider 扩展契约，SmartCMP、Ops Advisory、文档智鉴（Document Audit）与 Markdown Vault 参考实现。
+- [内嵌模式](https://atlasclaw.ai/zh/embedded-agent/): 菜单、悬浮与配置内嵌形态、动态页面 Context 匹配与常见问题。
+- [文档导航](https://atlasclaw.ai/zh/docs/): 精选入门、Provider 与部署文档入口。
+- [快速开始](https://atlasclaw.ai/zh/docs/getting-started/): 零 Token 启动、必填运行密钥与本地运行步骤。
+- [Providers 指南](https://atlasclaw.ai/zh/docs/providers/): Provider 扩展包目录结构、契约与命名约定。
+- [部署指南](https://atlasclaw.ai/zh/docs/deployment/): 嵌入式、独立式与共享 MySQL 高可用部署。
+- [发布记录](https://atlasclaw.ai/zh/releases/): 版本发布历史。
+
+## Source Repositories & Full Documentation
+
+- [AtlasClaw Core](https://github.com/CloudChef/atlasclaw): Core runtime, backend API, Web UI, migrations, and Quick Start guides.
+- [AtlasClaw Providers](https://github.com/CloudChef/atlasclaw-providers): SmartCMP, Ops Advisory, Document Audit (`audit-report`), Markdown Vault, Jira, and shared skills.
+- [AtlasClaw Documentation](https://github.com/CloudChef/atlasclaw-doc): Full bilingual (English & Chinese) Docusaurus manuals covering installation, administration, user guides, core reference, and provider integration.
+- [AtlasClaw Website](https://github.com/CloudChef/atlasclaw-web): Static Astro website for atlasclaw.ai.
