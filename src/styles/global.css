@@ -262,12 +262,14 @@ body.theme--light .site-nav__link--featured.is-active {
   display: flex;
   align-items: center;
   gap: 0.8rem;
+  flex-shrink: 0;
 }
 
 .github-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
   width: 3rem;
   height: 3rem;
   border: 1px solid var(--line);
@@ -295,6 +297,7 @@ body.theme--light .github-link {
 
 .locale-switch {
   display: inline-flex;
+  flex-shrink: 0;
   border: 1px solid var(--line);
   border-radius: 999px;
   padding: 0.2rem;
@@ -309,11 +312,13 @@ body.theme--light .locale-switch {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
   min-width: 3.2rem;
   padding: 0.55rem 0.8rem;
   border-radius: 999px;
   color: var(--text-dim);
   font-size: 0.9rem;
+  white-space: nowrap;
 }
 
 .locale-switch__item.is-active,
