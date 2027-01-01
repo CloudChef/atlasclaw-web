@@ -854,6 +854,7 @@ body.theme--light .code-block {
   display: grid;
   gap: 1.4rem;
   min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .release-card__header {
@@ -954,11 +955,13 @@ body.theme--light .code-block {
 .release-section-list {
   display: grid;
   gap: 1.1rem;
+  min-width: 0;
 }
 
 .release-detail-section {
   display: grid;
   gap: 0.75rem;
+  min-width: 0;
   padding: 0.2rem 0 0.2rem 1.2rem;
   border-left: 3px solid rgba(118, 191, 168, 0.36);
 }
@@ -2299,8 +2302,9 @@ body.theme--light .code-block {
   }
 
   .release-card {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
+    scroll-margin-top: 11rem;
   }
 
   .release-card__rail {
@@ -2321,7 +2325,7 @@ body.theme--light .code-block {
   }
 
   .release-card__header {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .release-card__tags {
@@ -2338,6 +2342,10 @@ body.theme--light .code-block {
     width: 100%;
     justify-content: center;
     flex-wrap: wrap;
+  }
+
+  .release-card {
+    scroll-margin-top: 18rem;
   }
 
   .hero,

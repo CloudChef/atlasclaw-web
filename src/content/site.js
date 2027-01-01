@@ -290,7 +290,12 @@ export const siteContent = {
       keywords: [
         "AtlasClaw release notes",
         "AtlasClaw releases",
+        "AtlasClaw v1.1.0",
         "AtlasClaw v1.0.1",
+        "Provider Extension Platform",
+        "Provider Management",
+        "Ops Advisory",
+        "Document Audit",
         "embedded AI assistant",
         "dynamic Context matching",
         "object actions",
@@ -322,18 +327,18 @@ export const siteContent = {
       stats: [
         {
           label: "Latest release",
-          value: "v1.0.1",
-          detail: "Image analysis, administrator access tokens, provider HTTP runtime, and more reliable workflows."
+          value: "v1.1.0",
+          detail: "Provider Extension Platform, global model routing, real usage analytics, P0 security hardening, Ops Advisory, and Document Audit."
         },
         {
           label: "Release entries",
-          value: "8",
-          detail: "Eight curated release entries spanning April through November 2026."
+          value: "9",
+          detail: "Nine curated release entries spanning April 2026 through January 2027."
         },
         {
           label: "Coverage",
           value: "Core + Providers",
-          detail: "Agent workflows, Embedded UX, governed actions, HA runtime, versioned Providers, and deployment."
+          detail: "Agent workflows, Extension Platform, governed actions, HA runtime, versioned Providers, and deployment."
         }
       ],
       index: {
@@ -354,6 +359,122 @@ export const siteContent = {
         secondaryLabel: "Open providers repo"
       },
       items: [
+        {
+          "id": "v1-1-0",
+          "version": "v1.1.0",
+          "dateIso": "2027-01-01",
+          "date": "January 1, 2027",
+          "title": "Provider Extension Platform, global model routing, security hardening, and v1.1 Providers",
+          "keywords": [
+            "AtlasClaw v1.1.0",
+            "Provider Extension Platform",
+            "Provider Management",
+            "Ops Advisory",
+            "Document Audit",
+            "SmartCMP reporting",
+            "Markdown Vault"
+          ],
+          "summary": "Core Provider Extension Platform (Manifest v1 / Host API 1.1), Provider Management 3-tier routing, real usage analytics, P0 security hardening, plus Ops Advisory, Document Audit, SmartCMP reporting, and Markdown Vault upgrades.",
+          "lede": "AtlasClaw Core v1.1.0 and AtlasClaw Providers v1.1.0 ship together with the Provider Extension Platform, centralized Core-managed storage and shared cache, dedicated Provider Management, hardened secrets and authentication, and major new extension providers.",
+          "tags": [
+            "Core + Providers",
+            "Extension Platform",
+            "Security & Governance"
+          ],
+          "highlights": [
+            {
+              "title": "Provider Extension Platform",
+              "description": "Self-contained UI extensions, Core-managed provider DB storage, cluster-shared extension cache, role-scoped operations, and explicit opt-in package gates."
+            },
+            {
+              "title": "Global model routing & P0 security",
+              "description": "Provider Management 3-tier routing, real per-(Key, Model) usage analytics, tokenless startup, mandatory JWT and encryption secrets, and AES-256-GCM encrypted user provider tokens."
+            },
+            {
+              "title": "Ops Advisory, Document Audit & SmartCMP",
+              "description": "New OS/software EOS/EOL and CVE advisory provider, opt-in offline-desensitized Document Audit workspace, SmartCMP general reporting and Ansible APIs, and Markdown Vault REST lifecycle."
+            }
+          ],
+          "sections": [
+            {
+              "eyebrow": "v1.1.0 · Core",
+              "title": "Provider Extension Platform and Core storage",
+              "body": [],
+              "points": [
+                "Introduce Manifest v1 / Host API 1.1 for self-contained provider UI extensions (/ext/{provider_type}/{nav_id}, /api/ui/extensions*), Agent Host integration, tool provider context, and chat document attachments (migration 013).",
+                "Centralize provider storage and legacy SQLite migration in Core (dbschema.json, context.host.db, provider_db_init.py, provider_db_migrate.py) with additive create_table and widen_text_column LONGTEXT migrations.",
+                "Add cluster-shared extension DB cache (extension_cache_entries, migration 016), role-scoped extension operations, and explicit service_providers opt-in enforcement (catalog.requires_config_entry: true).",
+                "Make grounded text web search optional with ungrounded fallback, add lightweight check_model_binding, expose optional text stream progress callbacks, and harden timeout and ClientDisconnect diagnostics."
+              ]
+            },
+            {
+              "eyebrow": "v1.1.0 · Core",
+              "title": "Provider Management, models, and real usage analytics",
+              "body": [],
+              "points": [
+                "Add dedicated Provider Management (/admin/providers, /api/provider-management/*, migration 015) for global provider activation, 3-tier model routing (Platform -> Provider -> Skill), capability-scoped policies, and optimistic concurrency control.",
+                "Record real per-key API call and token usage (model_usage, migration 014, /api/model-usage) split by (Key, Model) pair and restore MySQL usage overview, replacing mock statistics.",
+                "Support tokenless startup and dynamic UI model configuration with immediate runtime TokenPool and credential refresh, OpenCode Go and OpenRouter provider support, wider model_configs.api_key storage (migration 017), and reasoning-only connection checks."
+              ]
+            },
+            {
+              "eyebrow": "v1.1.0 · Core",
+              "title": "Security hardening, Access Tokens, and Embedded Mode",
+              "body": [],
+              "points": [
+                "Remove built-in JWT secret and encryption key defaults: ATLASCLAW_JWT_SECRET (or auth.jwt.secret_key) is required when auth is enabled, and ATLASCLAW_ENCRYPTION_KEY is required across all deployments.",
+                "Encrypt user provider tokens at rest with AES-256-GCM in user_provider_configs (migration 018) with reencrypt_secrets CLI support and read-only legacy user_setting.json fallback, alongside hardened auth, redirect, webhook, and browser guards.",
+                "Unify self-service Personal Access Tokens (for skill execution and webhook dispatch) and Provider Tokens on /account/tokens, streamline /channels IM config, and isolate embedded host-cookie sessions with surface=config and auto_height=1 support.",
+                "Add direct-answer and read-only tool streaming, model-generated intermediate feedback, selective reasoning effort, WeCom WebSocket validation reuse, MySQL pool_pre_ping/pool_recycle defaults, and bilingual Quick Start guides."
+              ]
+            },
+            {
+              "eyebrow": "v1.1.0 · Providers",
+              "title": "Ops Advisory and Document Audit extension providers",
+              "body": [],
+              "points": [
+                "Add Ops Advisory (ops-advisory), an extension-only provider for OS and software EOS/EOL lifecycle (including extended support plans such as EUS, ELS, ESM, LTSS, and ESU) and High/Critical CVE analysis via Chat and batch HTTP API (1-100 items), with vendor_reference provenance, contradictory ended reconciliation, optional web search fallback, and HA shared caching.",
+                "Add Document Audit (audit-report / File Audit), an opt-in document workspace built on Core UI extensions and unified provider DB storage, featuring bundled offline desensitization (CPU rules + offline PP-OCRv4 ONNX text masking, signature-field removal while keeping seals and dates), confirmation workbench, and shared-library pre-desensitization.",
+                "Enforce explicit role-authorized audit_rules snapshots (selection_mode: authorized_documents, builtin: null), feed the desensitized PDF into both text and visual stages, support .pdf/.docx/.doc/.wps reports plus Excel/text/JSON/XML/image references, and deliver 3-section editable DOCX reports with compliance audit trails and FIFO/per-model concurrency queuing."
+              ]
+            },
+            {
+              "eyebrow": "v1.1.0 · Providers",
+              "title": "SmartCMP, Markdown Vault, and general skills",
+              "body": [],
+              "points": [
+                "SmartCMP: Consolidate 6 analytics/reporting/export tools into skills/report with entity ID-to-name enrichment and localized XLSX/CSV/Markdown exports; add shared Ansible provisioning and lifecycle APIs; enrich single-alert analysis with dependency metrics and ES task logs; disallow reopening RESOLVED alerts; fix Grafana Prometheus resource health collection; and add user access token authority for approval and decomposition webhooks.",
+                "Markdown Vault: Add full Knowledge aggregate REST lifecycle (create, update, get, query, unpublish, delete), local resource-bounded text extraction for PDF/Office files, legacy .doc/.xls/.ppt and BMP attachment support, persisted knowledgeNo and sourceUrl metadata, and cross-tenant vault defaults.",
+                "General Skills: Extract standalone generic file-export skill (shared with SmartCMP reporting), fix pptx detail slide rendering, restrict provider/skill scaffolding skills from implicit routing, and align dependencies with Python 3.14.10."
+              ]
+            },
+            {
+              "eyebrow": "v1.1.0",
+              "title": "Upgrade notes",
+              "body": [],
+              "points": [
+                "Run alembic upgrade head once before starting nodes to apply migrations 013 through 018.",
+                "Set explicit non-empty ATLASCLAW_ENCRYPTION_KEY (required on all deployments) and ATLASCLAW_JWT_SECRET or auth.jwt.secret_key (required whenever auth is enabled); built-in fallback defaults were removed.",
+                "Use python -m app.atlasclaw.db.reencrypt_secrets when rotating keys or re-encrypting legacy secrets, and run scripts/provider_db_init.py or provider_db_migrate.py for providers declaring dbschema.json.",
+                "Opt-in providers declaring catalog.requires_config_entry: true (such as audit-report) stay disabled until explicitly configured under service_providers in atlasclaw.json."
+              ]
+            }
+          ],
+          "links": [
+            {
+              "label": "Core v1.1.0 release",
+              "href": "https://github.com/CloudChef/atlasclaw/releases/tag/v1.1.0"
+            },
+            {
+              "label": "Providers v1.1.0 release",
+              "href": "https://github.com/CloudChef/atlasclaw-providers/releases/tag/v1.1.0"
+            },
+            {
+              "label": "Upgrade guide",
+              "href": "https://github.com/CloudChef/atlasclaw-doc/blob/main/docs/manuals/installation/upgrade.md"
+            }
+          ]
+        },
         {
           "id": "v1-0-1",
           "version": "v1.0.1",
@@ -2242,7 +2363,12 @@ ATLASCLAW_RUN_AGENT_HEARTBEAT=false`,
       keywords: [
         "AtlasClaw 发布记录",
         "AtlasClaw 版本更新",
+        "AtlasClaw v1.1.0",
         "AtlasClaw v1.0.1",
+        "Provider 扩展平台",
+        "Provider 管理",
+        "Ops Advisory",
+        "文档智鉴",
         "悬浮 AI 助手",
         "动态 Context 匹配",
         "对象操作",
@@ -2274,18 +2400,18 @@ ATLASCLAW_RUN_AGENT_HEARTBEAT=false`,
       stats: [
         {
           label: "最新版本",
-          value: "v1.0.1",
-          detail: "图片分析、管理员访问令牌、Provider HTTP 运行时与更可靠的工作流。"
+          value: "v1.1.0",
+          detail: "Provider 扩展平台、全局模型路由、真实用量统计、P0 安全加固、Ops Advisory 与文档智鉴。"
         },
         {
           label: "发布条目",
-          value: "8",
-          detail: "八个精选发布条目，覆盖 2026 年 4 月至 11 月。"
+          value: "9",
+          detail: "九个精选发布条目，覆盖 2026 年 4 月至 2027 年 1 月。"
         },
         {
           label: "覆盖范围",
           value: "Core + Providers",
-          detail: "Agent 工作流、Embedded 体验、受控操作、HA 运行时、版本化 Providers 与部署。"
+          detail: "Agent 工作流、扩展平台、受控操作、HA 运行时、版本化 Providers 与部署。"
         }
       ],
       index: {
@@ -2306,6 +2432,122 @@ ATLASCLAW_RUN_AGENT_HEARTBEAT=false`,
         secondaryLabel: "打开 Providers 仓库"
       },
       items: [
+        {
+          "id": "v1-1-0",
+          "version": "v1.1.0",
+          "dateIso": "2027-01-01",
+          "date": "2027 年 1 月 1 日",
+          "title": "Provider 扩展平台、全局模型路由、安全加固与 v1.1 Providers",
+          "keywords": [
+            "AtlasClaw v1.1.0",
+            "Provider 扩展平台",
+            "Provider 管理",
+            "Ops Advisory",
+            "文档智鉴",
+            "SmartCMP 通用报表",
+            "Markdown Vault"
+          ],
+          "summary": "推出 Core Provider 扩展平台（Manifest v1 / Host API 1.1）、Provider 管理三层模型路由、真实用量统计与 P0 安全加固，并同步发布 Ops Advisory、文档智鉴、SmartCMP 报表及 Markdown Vault 升级。",
+          "lede": "AtlasClaw Core v1.1.0 与 AtlasClaw Providers v1.1.0 同步发布，带来完整的 Provider 扩展平台、Core 统一数据库存储与共享缓存、专属 Provider 管理界面、强制密钥与凭证加密加固，以及多项企业级 Provider 新能力。",
+          "tags": [
+            "Core + Providers",
+            "扩展平台",
+            "安全与治理"
+          ],
+          "highlights": [
+            {
+              "title": "Provider 扩展平台",
+              "description": "自包含 Provider UI 扩展、Core 统一托管数据库存储、集群共享扩展缓存、角色级扩展操作与显式 Opt-in 门禁。"
+            },
+            {
+              "title": "全局模型路由与 P0 安全加固",
+              "description": "Provider 管理三层路由、按 (Key, Model) 聚合的真实用量统计、零 Token 启动、强制 JWT 与加密密钥以及 AES-256-GCM 用户凭证加密。"
+            },
+            {
+              "title": "Ops Advisory、文档智鉴与 SmartCMP",
+              "description": "新增操作系统/软件 EOS/EOL 与 CVE 评估扩展、离线脱敏文档智鉴工作台、SmartCMP 通用报表与 Ansible API，以及 Markdown Vault 完整 REST 生命周期。"
+            }
+          ],
+          "sections": [
+            {
+              "eyebrow": "v1.1.0 · Core",
+              "title": "Provider 扩展平台与核心统一存储",
+              "body": [],
+              "points": [
+                "推出 Manifest v1 / Host API 1.1 扩展标准，支持自包含 Provider UI 扩展（/ext/{provider_type}/{nav_id}、/api/ui/extensions*）、Agent Host 集成、工具 Provider 上下文与对话文档附件（迁移 013）。",
+                "在 Core 层集中托管 Provider 数据库存储与旧 SQLite 迁移（dbschema.json、context.host.db、provider_db_init.py、provider_db_migrate.py），支持增量建表与 LONGTEXT 列扩容迁移。",
+                "新增集群共享扩展数据库缓存（extension_cache_entries，迁移 016）、角色级扩展操作与资源授权，并对 Opt-in 扩展包强制校验 service_providers 显式配置（catalog.requires_config_entry: true）。",
+                "支持可选原生联网搜索与无联网降级回退、轻量 check_model_binding 预检、可选文本流式进度回调，以及超时与客户端断连诊断增强。"
+              ]
+            },
+            {
+              "eyebrow": "v1.1.0 · Core",
+              "title": "Provider 管理、模型配置与真实用量统计",
+              "body": [],
+              "points": [
+                "新增专属 Provider 管理页（/admin/providers、/api/provider-management/*，迁移 015），支持全局启停、三层模型路由（平台 -> Provider -> Skill）、能力级策略与乐观锁并发控制。",
+                "上线真实 API 调用与 Token 用量记录（model_usage，迁移 014、/api/model-usage），按 (Key, Model) 维度拆分展示并修复 MySQL 用量总览，全面替代模拟统计。",
+                "支持零 Token 启动与界面动态模型配置（写入后实时刷新运行时 TokenPool 与凭证），新增 OpenCode Go 与 OpenRouter 模型提供商、扩容 model_configs.api_key（迁移 017）并兼容纯推理响应连通性校验。"
+              ]
+            },
+            {
+              "eyebrow": "v1.1.0 · Core",
+              "title": "安全加固、访问令牌与内嵌模式升级",
+              "body": [],
+              "points": [
+                "移除内置默认 JWT 密钥与加密密钥：启用认证时必须配置 ATLASCLAW_JWT_SECRET（或 auth.jwt.secret_key），所有部署必须配置 ATLASCLAW_ENCRYPTION_KEY。",
+                "通过 AES-256-GCM 将用户 Provider Token 加密落盘至 user_provider_configs（迁移 018），提供 reencrypt_secrets 重加密工具与旧版 user_setting.json 只读兼容回退，并全面加固认证、重定向、Webhook 与浏览器安全守卫。",
+                "在独立访问令牌页（/account/tokens）统一管理自助个人访问令牌（支持 Skill 执行与 Webhook 分发）和 Provider Token；精简 /channels 个人 IM 配置；增强内嵌模式宿主 Cookie 会话隔离、租户用户名隔离、surface=config 配置视图与 auto_height=1 自适应高度。",
+                "新增直答与只读工具流式输出、模型生成中间反馈、可选推理强度、企微配置校验复用长连接、MySQL 连接池 pre-ping/recycle 默认开启及中英双语 Quick Start 指南。"
+              ]
+            },
+            {
+              "eyebrow": "v1.1.0 · Providers",
+              "title": "Ops Advisory 与文档智鉴扩展 Provider",
+              "body": [],
+              "points": [
+                "新增免配置扩展 Provider Ops Advisory（ops-advisory），通过对话与批量 HTTP API（单次 1-100 项）评估操作系统与软件的 EOS/EOL 生命周期（含 EUS、ELS、ESM、LTSS、ESU 等扩展计划）及高危/严重 CVE，支持厂商参考数据溯源、矛盾 ended 结论自动纠偏、可选联网降级与 HA 集群共享缓存。",
+                "新增 Opt-in 扩展 Provider 文档智鉴（audit-report / 文件审核），基于 Core UI 扩展与统一数据库存储，内置离线脱敏技能（本地规则 + 离线 PP-OCRv4 ONNX 文字打码，清除签名栏文字与签名图并保留印章和日期）、人工确认工作台及共享资料库预脱敏。",
+                "严格基于角色授权并显式选中的 audit_rules 文档冻结规则快照（selection_mode: authorized_documents、builtin: null），文本与视觉阶段统一输入脱敏准备 PDF，支持 .pdf/.docx/.doc/.wps 主报告及多类参考附件，交付三段式可编辑 DOCX 报告、合规审计台账及 FIFO/按模型并发限流队列。"
+              ]
+            },
+            {
+              "eyebrow": "v1.1.0 · Providers",
+              "title": "SmartCMP、Markdown Vault 与通用技能",
+              "body": [],
+              "points": [
+                "SmartCMP：将 6 项只读分析/报表/导出工具整合至 skills/report 并支持实体 ID 转名称补全与多语言 XLSX/CSV/Markdown 导出；新增 Ansible 共享发放与生命周期 API；单条告警分析融合依赖指标与 ES 任务日志；禁止重开已解决告警；修复 Grafana Prometheus 资源健康指标采集；审批与拆单 Webhook 支持用户访问令牌授权。",
+                "Markdown Vault：新增 Knowledge 聚合完整 REST 生命周期（创建、更新、查询、下线、删除）、PDF/Office 本地轻量化文本提取、旧版 .doc/.xls/.ppt 与 BMP 附件解析、knowledgeNo 与 sourceUrl 持久化暴露及未配置知识库默认跨租户访问。",
+                "通用技能：抽离独立通用 file-export 导出技能（与 SmartCMP 报表共用引擎），修复 pptx 详情页渲染，禁止脚手架技能参与隐式路由，并将依赖统一对齐至 Python 3.14.10。"
+              ]
+            },
+            {
+              "eyebrow": "v1.1.0",
+              "title": "升级说明",
+              "body": [],
+              "points": [
+                "启动节点前执行一次 alembic upgrade head，应用数据库迁移 013 至 018。",
+                "显式配置非空 ATLASCLAW_ENCRYPTION_KEY（全部部署必填）与 ATLASCLAW_JWT_SECRET / auth.jwt.secret_key（开启认证时必填），旧版内置默认密钥已移除。",
+                "轮换密钥或重加密历史密文时运行 python -m app.atlasclaw.db.reencrypt_secrets；声明了 dbschema.json 的 Provider 需通过 scripts/provider_db_init.py 或 provider_db_migrate.py 完成初始化或迁移。",
+                "声明 catalog.requires_config_entry: true 的 Opt-in Provider（如 audit-report）默认不加载，需在 atlasclaw.json 的 service_providers 下显式配置后重启启用。"
+              ]
+            }
+          ],
+          "links": [
+            {
+              "label": "Core v1.1.0 发布",
+              "href": "https://github.com/CloudChef/atlasclaw/releases/tag/v1.1.0"
+            },
+            {
+              "label": "Providers v1.1.0 发布",
+              "href": "https://github.com/CloudChef/atlasclaw-providers/releases/tag/v1.1.0"
+            },
+            {
+              "label": "升级指南",
+              "href": "https://github.com/CloudChef/atlasclaw-doc/blob/main/i18n/zh-CN/docusaurus-plugin-content-docs/current/manuals/installation/upgrade.md"
+            }
+          ]
+        },
         {
           "id": "v1-0-1",
           "version": "v1.0.1",

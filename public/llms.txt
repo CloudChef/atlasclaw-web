@@ -30,7 +30,7 @@ AtlasClaw separates a thin, provider-agnostic Core runtime from versioned Provid
 - [Getting Started](https://atlasclaw.ai/en/docs/getting-started/): Zero-token startup, required runtime secrets, and local run flow.
 - [Providers Guide](https://atlasclaw.ai/en/docs/providers/): Provider package layout, extension manifests, and qualified naming.
 - [Deployment Guide](https://atlasclaw.ai/en/docs/deployment/): Embedded, standalone, and MySQL HA runtime configuration.
-- [Release Notes](https://atlasclaw.ai/en/releases/): Versioned release history.
+- [Release Notes](https://atlasclaw.ai/en/releases/): Versioned release history (latest: v1.1.0 for Core and Providers).
 
 ## Canonical Website Pages (中文)
 
@@ -42,7 +42,7 @@ AtlasClaw separates a thin, provider-agnostic Core runtime from versioned Provid
 - [快速开始](https://atlasclaw.ai/zh/docs/getting-started/): 零 Token 启动、必填运行密钥与本地运行步骤。
 - [Providers 指南](https://atlasclaw.ai/zh/docs/providers/): Provider 扩展包目录结构、契约与命名约定。
 - [部署指南](https://atlasclaw.ai/zh/docs/deployment/): 嵌入式、独立式与共享 MySQL 高可用部署。
-- [发布记录](https://atlasclaw.ai/zh/releases/): 版本发布历史。
+- [发布记录](https://atlasclaw.ai/zh/releases/): 版本发布历史（最新：Core 与 Providers v1.1.0）。
 
 ## Source Repositories & Full Documentation
 
